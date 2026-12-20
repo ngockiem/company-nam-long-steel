@@ -1,0 +1,357 @@
+@import "tailwindcss";
+
+@theme {
+  --color-architectural-white: #F7F8F9;
+  --color-steel-mist: #E9EEF2;
+  --color-forge-charcoal: #11151A;
+  --color-marine-slate: #0B4F6C;
+  --color-brushed-steel: #CBD4DC;
+  --color-mill-scale: #9E6B43;
+
+  --color-light-primary: #0B4F6C;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #E3F3FF;
+  --color-light-on-primary-container: #00344A;
+  --color-light-secondary: #82542E;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #FFEDE3;
+  --color-light-on-secondary-container: #4C2704;
+  --color-light-surface: #F7F8F9;
+  --color-light-surface-container-low: #EFF3F6;
+  --color-light-surface-container: #E9EEF2;
+  --color-light-surface-container-high: #E0E6EC;
+  --color-light-on-surface: #11151A;
+  --color-light-on-surface-variant: #41484D;
+  --color-light-outline: #71787E;
+  --color-light-outline-variant: #CBD4DC;
+
+  --radius-none: 0px;
+  --radius-sm: 2px;
+  --radius-DEFAULT: 2px;
+  --radius-md: 4px;
+  --radius-full: 9999px;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-gutter-2xl: 48px;
+  --spacing-section-sm: 64px;
+  --spacing-section-lg: 112px;
+  --spacing-page-margin: 48px;
+
+  --font-display: var(--font-alata), sans-serif;
+  --font-headline: var(--font-alata), sans-serif;
+  --font-title: var(--font-roboto), sans-serif;
+  --font-body: var(--font-roboto), sans-serif;
+  --font-label: var(--font-roboto), sans-serif;
+  --font-mono: var(--font-roboto), sans-serif;
+
+  --text-display-xl: 64px;
+  --text-display-xl--line-height: 68px;
+  --text-display-xl--letter-spacing: -1.5px;
+  --text-display-xl--font-weight: 400;
+
+  --text-display-xl-mobile: 32px;
+  --text-display-xl-mobile--line-height: 38px;
+  --text-display-xl-mobile--letter-spacing: -0.5px;
+  --text-display-xl-mobile--font-weight: 400;
+
+  --text-display-lg: 48px;
+  --text-display-lg--line-height: 54px;
+  --text-display-lg--letter-spacing: -1px;
+  --text-display-lg--font-weight: 400;
+
+  --text-display-lg-mobile: 30px;
+  --text-display-lg-mobile--line-height: 36px;
+  --text-display-lg-mobile--letter-spacing: -0.4px;
+  --text-display-lg-mobile--font-weight: 400;
+
+  --text-headline-lg: 36px;
+  --text-headline-lg--line-height: 42px;
+  --text-headline-lg--letter-spacing: -0.6px;
+  --text-headline-lg--font-weight: 400;
+
+  --text-headline-lg-mobile: 26px;
+  --text-headline-lg-mobile--line-height: 32px;
+  --text-headline-lg-mobile--letter-spacing: -0.3px;
+  --text-headline-lg-mobile--font-weight: 400;
+
+  --text-headline-md: 24px;
+  --text-headline-md--line-height: 30px;
+  --text-headline-md--letter-spacing: -0.3px;
+  --text-headline-md--font-weight: 400;
+
+  --text-title-lg: 20px;
+  --text-title-lg--line-height: 28px;
+  --text-title-lg--letter-spacing: -0.2px;
+  --text-title-lg--font-weight: 600;
+
+  --text-title-md: 16px;
+  --text-title-md--line-height: 24px;
+  --text-title-md--letter-spacing: 0px;
+  --text-title-md--font-weight: 600;
+
+  --text-body-lg: 18px;
+  --text-body-lg--line-height: 28px;
+  --text-body-lg--letter-spacing: 0px;
+  --text-body-lg--font-weight: 400;
+
+  --text-body-md: 15px;
+  --text-body-md--line-height: 24px;
+  --text-body-md--letter-spacing: 0px;
+  --text-body-md--font-weight: 400;
+
+  --text-label-lg: 13px;
+  --text-label-lg--line-height: 18px;
+  --text-label-lg--letter-spacing: 1.2px;
+  --text-label-lg--font-weight: 600;
+
+  --text-label-sm: 12px;
+  --text-label-sm--line-height: 16px;
+  --text-label-sm--letter-spacing: 1.4px;
+  --text-label-sm--font-weight: 600;
+
+  --text-mono-metric: 28px;
+  --text-mono-metric--line-height: 32px;
+  --text-mono-metric--letter-spacing: -0.5px;
+  --text-mono-metric--font-weight: 500;
+
+  --text-mono-code: 12px;
+  --text-mono-code--line-height: 16px;
+  --text-mono-code--letter-spacing: 0.6px;
+  --text-mono-code--font-weight: 500;
+
+  --transition-duration-state-change: 150ms;
+  --transition-duration-chevron-reveal: 500ms;
+  --transition-duration-drawer-enter: 280ms;
+  --ease-state-change: cubic-bezier(0.2, 0, 0, 1);
+  --ease-chevron-reveal: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-drawer-enter: cubic-bezier(0.2, 0, 0, 1);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* NK Làm Web Demo Notice Banner */
+.demo-notice {
+  background-color: #1e3a8a;
+  color: #ffffff;
+  font-family: var(--font-be-vietnam-pro), "Be Vietnam Pro", sans-serif;
+  font-size: 13px;
+  line-height: 1.45;
+  flex-shrink: 0;
+  position: relative;
+  z-index: 50;
+  width: 100%;
+}
+
+.demo-notice-inner {
+  width: 92%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 9px 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px 10px;
+  text-align: center;
+}
+
+.demo-notice-logo {
+  width: 42px;
+  height: auto;
+  flex-shrink: 0;
+  filter: brightness(0) invert(1);
+}
+
+.demo-notice strong {
+  font-weight: 700;
+}
+
+@media (max-width: 480px) {
+  .demo-notice-inner {
+    padding: 8px 4px;
+    font-size: 12px;
+    gap: 8px;
+    flex-wrap: nowrap;
+    text-align: left;
+  }
+
+  .demo-notice-logo {
+    width: 30px;
+  }
+}
+
+/* Shared Architectural Grid & Steel Atmosphere */
+.bg-technical-grid {
+  background-image:
+    linear-gradient(to right, rgba(11, 79, 108, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(11, 79, 108, 0.045) 1px, transparent 1px),
+    linear-gradient(to right, rgba(11, 79, 108, 0.02) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(11, 79, 108, 0.02) 1px, transparent 1px);
+  background-size: 96px 96px, 96px 96px, 24px 24px, 24px 24px;
+  background-position: -1px -1px;
+}
+
+.bg-steel-atmosphere {
+  background:
+    radial-gradient(circle at 82% 28%, rgba(11, 79, 108, 0.065) 0%, rgba(233, 238, 242, 0.45) 42%, transparent 74%),
+    linear-gradient(135deg, #F7F8F9 0%, #F1F4F7 55%, #E9EEF2 100%);
+}
+
+.steel-img-tone {
+  filter: saturate(0.74) contrast(1.03) brightness(1.03);
+}
+
+.bento-photo {
+  filter: saturate(0.68) contrast(1.06) brightness(1.02);
+}
+
+/* Scrollbar hiding for chapter containers & thin technical scrollbar */
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.post-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(11, 79, 108, 0.3) transparent;
+}
+.post-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+.post-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.post-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(11, 79, 108, 0.28);
+  border-radius: 2px;
+}
+.post-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(11, 79, 108, 0.5);
+}
+
+/* Scroll cue drop animation */
+@keyframes scrollArrowDrop {
+  0% {
+    transform: translateY(-4px);
+    opacity: 0;
+  }
+  25% {
+    transform: translateY(-1px);
+    opacity: 1;
+  }
+  75% {
+    transform: translateY(4px);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(6px);
+    opacity: 0;
+  }
+}
+
+.animate-scroll-drop {
+  animation: scrollArrowDrop 2s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+/* 01. Home 3D Bento Flip */
+.bento-card {
+  perspective: 1400px;
+}
+.bento-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform var(--flip-duration, 1.15s) cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
+}
+.bento-card.is-flipped .bento-inner,
+.bento-card:hover .bento-inner {
+  transform: rotateY(180deg);
+}
+.bento-face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  transform: rotateY(0deg);
+}
+.bento-face:not(.bento-back) {
+  visibility: visible;
+  opacity: 1;
+  transition: visibility 0s linear 0.52s, opacity 0s linear 0.52s;
+}
+.bento-card.is-flipped .bento-face:not(.bento-back),
+.bento-card:hover .bento-face:not(.bento-back) {
+  visibility: hidden;
+  opacity: 0;
+  pointer-events: none;
+}
+.bento-back {
+  transform: rotateY(180deg);
+  visibility: hidden;
+  opacity: 0;
+  pointer-events: none;
+  transition: visibility 0s linear 0.52s, opacity 0s linear 0.52s;
+}
+.bento-card.is-flipped .bento-back,
+.bento-card:hover .bento-back {
+  visibility: visible;
+  opacity: 1;
+  pointer-events: auto;
+  z-index: 2;
+  transition: visibility 0s linear 0.52s, opacity 0s linear 0.52s;
+}
+
+/* 03. Products Dual-Track Marquee */
+@keyframes marqueeUp {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(0, -50%, 0);
+  }
+}
+@keyframes marqueeDown {
+  0% {
+    transform: translate3d(0, -50%, 0);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}
+.marquee-track-up {
+  animation: marqueeUp 54s linear infinite;
+  will-change: transform;
+}
+.marquee-track-down {
+  animation: marqueeDown 58s linear infinite;
+  will-change: transform;
+}
+.marquee-col:hover .marquee-track-up,
+.marquee-col:hover .marquee-track-down {
+  animation-play-state: paused;
+}
+.marquee-mask {
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 7%, #000 93%, transparent 100%);
+  mask-image: linear-gradient(to bottom, transparent 0%, #000 7%, #000 93%, transparent 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-scroll-drop,
+  .marquee-track-up,
+  .marquee-track-down {
+    animation: none !important;
+  }
+  .bento-inner {
+    transition: none !important;
+  }
+}
