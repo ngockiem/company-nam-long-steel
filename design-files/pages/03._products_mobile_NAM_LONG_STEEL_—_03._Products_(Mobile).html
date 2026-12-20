@@ -1,0 +1,424 @@
+<!DOCTYPE html><html lang="vi" class="h-full overflow-hidden"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NAM LONG STEEL — 03. Products (Mobile)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'architectural-white': '#F7F8F9',
+        'steel-mist': '#E9EEF2',
+        'forge-charcoal': '#11151A',
+        'marine-slate': '#0B4F6C',
+        'brushed-steel': '#CBD4DC',
+        'mill-scale': '#9E6B43',
+        'light-primary': '#0B4F6C',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E3F3FF',
+        'light-on-primary-container': '#00344A',
+        'light-secondary': '#82542E',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEDE3',
+        'light-on-secondary-container': '#4C2704',
+        'light-surface': '#F7F8F9',
+        'light-surface-container-low': '#EFF3F6',
+        'light-surface-container': '#E9EEF2',
+        'light-surface-container-high': '#E0E6EC',
+        'light-on-surface': '#11151A',
+        'light-on-surface-variant': '#41484D',
+        'light-outline': '#71787E',
+        'light-outline-variant': '#CBD4DC',
+        'dark-primary': '#97CDEF',
+        'dark-on-primary': '#00344A',
+        'dark-primary-container': '#0B4F6C',
+        'dark-on-primary-container': '#E3F3FF',
+        'dark-secondary': '#F8BA8B',
+        'dark-on-secondary': '#4C2704',
+        'dark-secondary-container': '#6A3F1B',
+        'dark-on-secondary-container': '#FFDCC4',
+        'dark-surface': '#11151A',
+        'dark-surface-container-low': '#181C21',
+        'dark-surface-container': '#1C2127',
+        'dark-surface-container-high': '#262B33',
+        'dark-on-surface': '#F7F8F9',
+        'dark-on-surface-variant': '#CBD4DC',
+        'dark-outline': '#8A9298',
+        'dark-outline-variant': '#2E3640',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '2px',
+        'md': '4px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'gutter-2xl': '48px',
+        'section-sm': '64px',
+        'section-lg': '112px',
+        'page-margin': '48px',
+      },
+      fontFamily: {
+        'display': ['"Alata"', 'sans-serif'],
+        'headline': ['"Alata"', 'sans-serif'],
+        'title': ['"Roboto"', 'sans-serif'],
+        'body': ['"Roboto"', 'sans-serif'],
+        'label': ['"Roboto"', 'sans-serif'],
+        'mono': ['"Roboto"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['64px', { lineHeight: '68px', letterSpacing: '-1.5px', fontWeight: '400' }],
+        'display-xl-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-1.0px', fontWeight: '400' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '400' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.6px', fontWeight: '400' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.3px', fontWeight: '400' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '400' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '1.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '1.4px', fontWeight: '600' }],
+        'mono-metric': ['28px', { lineHeight: '32px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'mono-code': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'chevron-reveal': '500ms',
+        'drawer-enter': '280ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'chevron-reveal': '0ms',
+        'drawer-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'chevron-reveal': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'drawer-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <script>
+    if (window.tailwind && window.tailwind.config && window.tailwind.config.theme && window.tailwind.config.theme.extend) {
+      window.tailwind.config.theme.extend.fontFamily = {
+        display: ['"Alata"', 'sans-serif'],
+        headline: ['"Alata"', 'sans-serif'],
+        title: ['"Roboto"', 'sans-serif'],
+        body: ['"Roboto"', 'sans-serif'],
+        label: ['"Roboto"', 'sans-serif'],
+        mono: ['"Roboto"', 'sans-serif'],
+      };
+    }
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Alata&amp;family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    .bg-technical-grid {
+      background-image:
+        linear-gradient(to right, rgba(11, 79, 108, 0.045) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(11, 79, 108, 0.045) 1px, transparent 1px),
+        linear-gradient(to right, rgba(11, 79, 108, 0.02) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(11, 79, 108, 0.02) 1px, transparent 1px);
+      background-size: 96px 96px, 96px 96px, 24px 24px, 24px 24px;
+      background-position: -1px -1px;
+    }
+    .bg-steel-atmosphere {
+      background:
+        radial-gradient(circle at 82% 28%, rgba(11, 79, 108, 0.065) 0%, rgba(233, 238, 242, 0.45) 42%, transparent 74%),
+        linear-gradient(135deg, #F7F8F9 0%, #F1F4F7 55%, #E9EEF2 100%);
+    }
+    .steel-img-tone { filter: saturate(0.74) contrast(1.03) brightness(1.03); }
+    dialog#nav-drawer {
+      margin: 0 0 0 auto;
+      transform: translateX(100%);
+      opacity: 0;
+      box-shadow: -24px 0 64px rgba(17, 21, 26, 0.14);
+      transition: transform 0.52s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.42s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    dialog#nav-drawer.is-open { transform: translateX(0); opacity: 1; }
+    dialog#nav-drawer::backdrop { background: rgba(17, 21, 26, 0); backdrop-filter: blur(0px); transition: background-color 0.46s ease, backdrop-filter 0.46s ease; }
+    dialog#nav-drawer.is-open::backdrop { background: rgba(17, 21, 26, 0.46); backdrop-filter: blur(5px); }
+    #catalog-overview { transition: opacity 0.3s ease, transform 0.34s ease; }
+    #catalog-overview.is-hidden { opacity: 0; transform: scale(0.95); pointer-events: none; }
+    #product-detail-panel { transition: opacity 0.36s ease, transform 0.4s ease; }
+    #product-detail-panel.is-closed { opacity: 0; transform: scale(0.96); pointer-events: none; }
+    #product-detail-panel.is-open { opacity: 1; transform: scale(1); pointer-events: auto; }
+  </style>
+</head>
+<body class="flex flex-col h-full overflow-hidden bg-light-surface text-light-on-surface font-body antialiased selection:bg-marine-slate selection:text-light-on-primary">
+
+  <header class="relative shrink-0 z-40 flex items-center justify-between px-5 py-3 bg-light-surface border-b border-light-outline-variant/60">
+    <a href="../mobile-home/TrangChuMobile.html" class="inline-flex items-center gap-gutter-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+      <svg width="30" height="22" viewBox="0 0 32 24" fill="none" aria-hidden="true" class="text-light-primary shrink-0">
+        <polygon points="0,0 12,0 22,12 12,24 0,24 10,12" fill="currentColor"></polygon>
+        <polygon points="16,0 22,0 32,12 22,24 16,24 26,12" fill="#9E6B43"></polygon>
+      </svg>
+      <div class="flex flex-col">
+        <span class="font-headline text-title-md tracking-widest uppercase text-light-on-surface leading-none" data-design-text-token="title-md">NAM LONG</span>
+        <span class="font-mono text-mono-code uppercase text-light-on-surface-variant mt-0.5" data-design-text-token="mono-code">STEEL</span>
+      </div>
+    </a>
+    <div class="flex items-center gap-gutter-sm">
+      <div role="group" aria-label="Chọn ngôn ngữ" class="inline-flex items-center h-10 border border-light-outline-variant rounded-sm bg-light-surface font-label text-label-sm tracking-widest">
+        <button id="lang-vi" type="button" class="px-3 h-full text-light-primary bg-light-surface-container transition-colors">VI</button>
+        <span class="w-px h-4 bg-light-outline-variant" aria-hidden="true"></span>
+        <button id="lang-en" type="button" class="px-3 h-full text-light-on-surface-variant hover:text-light-primary transition-colors">EN</button>
+      </div>
+      <button id="open-nav-drawer" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Mở danh mục điều hướng" class="inline-flex items-center justify-center w-10 h-10 border border-light-outline-variant bg-light-surface text-light-on-surface rounded-sm hover:border-light-primary hover:text-light-primary transition-colors">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+      </button>
+    </div>
+  </header>
+
+  <div class="relative flex-1 min-h-0 w-full overflow-hidden bg-steel-atmosphere flex flex-col">
+    <div class="absolute inset-0 pointer-events-none z-0 overflow-hidden" aria-hidden="true">
+      <div class="absolute inset-0 bg-technical-grid" style="-webkit-mask-image: radial-gradient(ellipse 85% 80% at 50% 45%, #000 35%, transparent 100%); mask-image: radial-gradient(ellipse 85% 80% at 50% 45%, #000 35%, transparent 100%);"></div>
+    </div>
+
+    <main class="relative z-10 flex-1 min-h-0 flex flex-col justify-center px-5 py-3 gap-3 overflow-y-auto">
+      <div class="grid items-center">
+        <!-- Layer A: Catalog Overview -->
+        <div id="catalog-overview" class="col-start-1 row-start-1 flex flex-col gap-3">
+          <div class="inline-flex items-center gap-3 self-start">
+            <span class="w-6 h-0.5 bg-mill-scale" aria-hidden="true"></span>
+            <span id="prod-eyebrow" class="font-label text-label-sm uppercase tracking-widest text-light-secondary">SẢN PHẨM · 03 / 07</span>
+          </div>
+
+          <h1 id="prod-headline" class="font-headline text-headline-lg-mobile text-light-on-surface text-balance">Hệ sinh thái thép kết cấu &amp; công nghiệp.</h1>
+
+          <div class="flex flex-col divide-y divide-light-outline-variant border-y border-light-outline-variant">
+            <button type="button" data-prod-id="hrc" class="prod-item-btn group w-full py-2.5 flex items-center justify-between gap-2 text-left">
+              <span class="prod-item-title font-title text-title-md text-light-on-surface group-hover:text-light-primary">Thép cuộn cán nóng (HRC)</span>
+              <span class="inline-flex items-center gap-1.5 shrink-0"><span class="font-mono text-mono-code text-light-primary">SS400</span><span class="material-symbols-outlined text-title-md text-light-primary/70" aria-hidden="true">arrow_forward</span></span>
+            </button>
+            <button type="button" data-prod-id="rebar" class="prod-item-btn group w-full py-2.5 flex items-center justify-between gap-2 text-left">
+              <span class="prod-item-title font-title text-title-md text-light-on-surface group-hover:text-light-primary">Thép thanh vằn xây dựng</span>
+              <span class="inline-flex items-center gap-1.5 shrink-0"><span class="font-mono text-mono-code text-light-primary">CB500V</span><span class="material-symbols-outlined text-title-md text-light-primary/70" aria-hidden="true">arrow_forward</span></span>
+            </button>
+            <button type="button" data-prod-id="beams" class="prod-item-btn group w-full py-2.5 flex items-center justify-between gap-2 text-left">
+              <span class="prod-item-title font-title text-title-md text-light-on-surface group-hover:text-light-primary">Thép hình chữ H, I, U, V</span>
+              <span class="inline-flex items-center gap-1.5 shrink-0"><span class="font-mono text-mono-code text-light-primary">A992</span><span class="material-symbols-outlined text-title-md text-light-primary/70" aria-hidden="true">arrow_forward</span></span>
+            </button>
+            <button type="button" data-prod-id="galvanized" class="prod-item-btn group w-full py-2.5 flex items-center justify-between gap-2 text-left">
+              <span class="prod-item-title font-title text-title-md text-light-on-surface group-hover:text-light-primary">Tôn mạ kẽm &amp; hợp kim</span>
+              <span class="inline-flex items-center gap-1.5 shrink-0"><span class="font-mono text-mono-code text-light-primary">Z275</span><span class="material-symbols-outlined text-title-md text-light-primary/70" aria-hidden="true">arrow_forward</span></span>
+            </button>
+            <button type="button" data-prod-id="pipes" class="prod-item-btn group w-full py-2.5 flex items-center justify-between gap-2 text-left">
+              <span class="prod-item-title font-title text-title-md text-light-on-surface group-hover:text-light-primary">Ống thép hàn công nghiệp</span>
+              <span class="inline-flex items-center gap-1.5 shrink-0"><span class="font-mono text-mono-code text-light-primary">API 5L</span><span class="material-symbols-outlined text-title-md text-light-primary/70" aria-hidden="true">arrow_forward</span></span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Layer B: Product Detail -->
+        <section id="product-detail-panel" aria-live="polite" aria-hidden="true" class="col-start-1 row-start-1 is-closed flex flex-col gap-3 border-l-2 border-light-primary pl-4 py-1">
+          <div class="flex items-center justify-between gap-2">
+            <button id="detail-back-btn" type="button" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 bg-light-surface-container border border-light-primary/45 text-light-primary font-label text-label-sm uppercase tracking-widest rounded-sm">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+              <span id="detail-back-label">Danh mục</span>
+            </button>
+            <span id="detail-code-badge" class="font-mono text-mono-code uppercase text-light-secondary">NV-01 · HRC</span>
+          </div>
+
+          <h2 id="detail-title" class="font-headline text-headline-md text-light-on-surface text-balance">Thép cuộn cán nóng (HRC)</h2>
+          <p id="detail-desc" class="font-body text-body-md text-light-on-surface-variant"></p>
+
+          <div class="flex flex-col divide-y divide-light-outline-variant border-y border-light-outline-variant">
+            <div class="py-2 flex items-center justify-between gap-3"><span id="spec-lbl-std" class="font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant">Tiêu chuẩn</span><span id="detail-standards" class="font-mono text-mono-code text-light-on-surface text-right"></span></div>
+            <div class="py-2 flex items-center justify-between gap-3"><span id="spec-lbl-dim" class="font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant">Quy cách</span><span id="detail-dimensions" class="font-mono text-mono-code text-light-on-surface text-right"></span></div>
+            <div class="py-2 flex items-center justify-between gap-3"><span id="spec-lbl-app" class="font-label text-label-sm uppercase tracking-wider text-light-on-surface-variant">Ứng dụng</span><span id="detail-applications" class="font-body text-label-sm text-light-on-surface text-right"></span></div>
+          </div>
+
+          <div class="flex items-center justify-between gap-2 pt-1">
+            <a href="../mobile-contact/LienHeMobile.html" class="inline-flex items-center gap-1.5 px-3 py-2 bg-light-primary text-light-on-primary font-label text-label-sm uppercase tracking-widest rounded-sm">
+              <span id="detail-rfq-label">Báo giá</span><span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span>
+            </a>
+            <button id="detail-next-btn" type="button" class="inline-flex items-center gap-1 font-label text-label-sm uppercase tracking-widest text-light-primary">
+              <span id="detail-next-label">Tiếp theo</span><span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </button>
+          </div>
+        </section>
+      </div>
+
+      <!-- Horizontal 1-Row Product Image Slider (1 image at a time) -->
+      <div id="mobile-prod-slider" class="relative w-full h-44 overflow-hidden bg-light-surface-container border border-light-outline-variant rounded-sm shrink-0">
+        <div id="mobile-prod-track" class="flex h-full transition-transform duration-500 ease-out will-change-transform"></div>
+        <div class="absolute inset-x-0 bottom-0 h-12 bg-gradient-to-t from-forge-charcoal/45 to-transparent pointer-events-none"></div>
+        <div class="absolute bottom-1.5 left-1.5 right-1.5 z-10 flex items-center justify-between gap-2">
+          <span id="mobile-prod-badge" class="bg-light-surface/90 px-1.5 py-0.5 border border-light-outline-variant rounded-sm font-mono text-[10px] leading-tight tracking-wide text-light-on-surface truncate">NV-01 · HRC</span>
+          <div class="inline-flex items-center border border-light-surface/40 bg-forge-charcoal/65 rounded-sm shrink-0">
+            <button id="prod-slide-prev" type="button" aria-label="Ảnh trước" class="w-6 h-6 inline-flex items-center justify-center text-light-surface hover:text-mill-scale transition-colors"><span class="material-symbols-outlined text-base leading-none" aria-hidden="true">chevron_left</span></button>
+            <span class="w-px h-3 bg-light-surface/25" aria-hidden="true"></span>
+            <button id="prod-slide-next" type="button" aria-label="Ảnh tiếp theo" class="w-6 h-6 inline-flex items-center justify-center text-light-surface hover:text-mill-scale transition-colors"><span class="material-symbols-outlined text-base leading-none" aria-hidden="true">chevron_right</span></button>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <dialog id="nav-drawer" data-component-id="drawer-right" data-component-type="drawer" data-component-variant="right" aria-labelledby="drawer-title" class="m-0 ml-auto h-full max-h-none w-full max-w-sm bg-light-surface text-light-on-surface border-l border-light-outline-variant p-0 overflow-hidden">
+    <div class="relative h-full flex flex-col justify-between bg-steel-atmosphere">
+      <div class="absolute inset-0 bg-technical-grid opacity-70 pointer-events-none" aria-hidden="true"></div>
+      <header class="relative z-10 flex items-center justify-between px-6 py-4 border-b border-light-outline-variant bg-light-surface/80 backdrop-blur-sm">
+        <div class="flex items-center gap-3"><svg width="26" height="20" viewBox="0 0 32 24" fill="none" aria-hidden="true" class="text-light-primary shrink-0"><polygon points="0,0 12,0 22,12 12,24 0,24 10,12" fill="currentColor"></polygon><polygon points="16,0 22,0 32,12 22,24 16,24 26,12" fill="#9E6B43"></polygon></svg><div class="flex flex-col"><h2 id="drawer-title" class="font-headline text-title-md uppercase tracking-widest text-light-on-surface leading-none">NAM LONG</h2><span class="font-mono text-mono-code uppercase tracking-widest text-light-secondary mt-0.5">STEEL · MOBILE</span></div></div>
+        <button id="close-nav-drawer" type="button" aria-label="Đóng menu" class="inline-flex items-center justify-center w-10 h-10 border border-light-outline-variant bg-light-surface rounded-sm text-light-on-surface"><span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span></button>
+      </header>
+      <nav class="relative z-10 flex-1 overflow-y-auto px-6 py-4 flex flex-col justify-center gap-1">
+        <a href="../mobile-home/TrangChuMobile.html" class="flex items-center justify-between gap-3 px-3.5 py-2.5 rounded-sm border-l-2 border-transparent text-light-on-surface hover:bg-light-surface-container/60"><div class="flex items-center gap-3"><span class="font-mono text-mono-code text-light-on-surface-variant w-5">01</span><span class="font-headline text-title-lg" data-i18n="nav01">Trang chủ</span></div></a>
+        <a href="../mobile-about/GioiThieuMobile.html" class="flex items-center justify-between gap-3 px-3.5 py-2.5 rounded-sm border-l-2 border-transparent text-light-on-surface hover:bg-light-surface-container/60"><div class="flex items-center gap-3"><span class="font-mono text-mono-code text-light-on-surface-variant w-5">02</span><span class="font-headline text-title-lg" data-i18n="nav02">Giới thiệu</span></div></a>
+        <a href="SanPhamMobile.html" class="flex items-center justify-between gap-3 px-3.5 py-2.5 rounded-sm border-l-2 border-light-primary bg-light-surface-container/75 text-light-primary"><div class="flex items-center gap-3"><span class="font-mono text-mono-code text-light-secondary w-5">03</span><span class="font-headline text-title-lg" data-i18n="nav03">Sản phẩm</span></div><span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span></a>
+        <a href="../mobile-capabilities/NangLucSanXuatMobile.html" class="flex items-center justify-between gap-3 px-3.5 py-2.5 rounded-sm border-l-2 border-transparent text-light-on-surface hover:bg-light-surface-container/60"><div class="flex items-center gap-3"><span class="font-mono text-mono-code text-light-on-surface-variant w-5">04</span><span class="font-headline text-title-lg" data-i18n="nav04">Năng lực sản xuất</span></div></a>
+        <a href="../mobile-projects/DuAnMobile.html" class="flex items-center justify-between gap-3 px-3.5 py-2.5 rounded-sm border-l-2 border-transparent text-light-on-surface hover:bg-light-surface-container/60"><div class="flex items-center gap-3"><span class="font-mono text-mono-code text-light-on-surface-variant w-5">05</span><span class="font-headline text-title-lg" data-i18n="nav05">Dự án</span></div></a>
+        <a href="../mobile-news-careers/TinTucTuyenDungMobile.html" class="flex items-center justify-between gap-3 px-3.5 py-2.5 rounded-sm border-l-2 border-transparent text-light-on-surface hover:bg-light-surface-container/60"><div class="flex items-center gap-3"><span class="font-mono text-mono-code text-light-on-surface-variant w-5">06</span><span class="font-headline text-title-lg" data-i18n="nav06">Tin tức &amp; Tuyển dụng</span></div></a>
+        <a href="../mobile-contact/LienHeMobile.html" class="flex items-center justify-between gap-3 px-3.5 py-2.5 rounded-sm border-l-2 border-transparent text-light-on-surface hover:bg-light-surface-container/60"><div class="flex items-center gap-3"><span class="font-mono text-mono-code text-light-on-surface-variant w-5">07</span><span class="font-headline text-title-lg" data-i18n="nav07">Liên hệ</span></div></a>
+      </nav>
+      <footer class="relative z-10 px-6 py-4 border-t border-light-outline-variant bg-light-surface/75 flex items-center justify-between gap-3">
+        <div class="flex flex-col"><span class="font-label text-label-sm uppercase tracking-widest text-light-on-surface">NAM LONG STEEL</span><span class="font-mono text-mono-code text-light-on-surface-variant">028 3822 xxxx</span></div>
+        <a href="../mobile-contact/LienHeMobile.html" class="inline-flex items-center gap-1.5 px-3 py-2 bg-light-primary text-light-on-primary font-label text-label-sm uppercase tracking-widest rounded-sm"><span data-i18n="drawerQuote">Báo giá</span><span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span></a>
+      </footer>
+    </div>
+  </dialog>
+
+  <script data-stitch-original-script="9090a1fd66a96407===../../images/editorial_home_coils.jpg|||9090a1fd66a96407===../../images/editorial_home_coils.jpg|||fd40d996a6d5c63c===../../images/beat_02_coils.jpg|||95cf856c448be49f===../../images/prod_hrc_edge.jpg|||7108fc9cedd431b5===../../images/editorial_prod_rebar.jpg|||7108fc9cedd431b5===../../images/editorial_prod_rebar.jpg|||93b57da5caa6d9fe===../../images/macro_rebar_bundle.jpg|||ada7b725bfb2cea0===../../images/prod_rebar_detail.jpg|||9a684a1d6356d33f===../../images/editorial_about_beams.jpg|||9a684a1d6356d33f===../../images/editorial_about_beams.jpg|||e876dd940b867bd9===../../images/macro_steel_joint.jpg|||b721911b80ad0fa8===../../images/beat_03_beams.jpg|||030b844e69acc275===../../images/editorial_prod_galvanized.jpg|||030b844e69acc275===../../images/editorial_prod_galvanized.jpg|||d9ff774d6a3a26cd===../../images/prod_galvanized_sheets.jpg|||602db54ddd6ebf9c===../../images/prod_galvanized_purlin.jpg|||3a70e6dc11cf2e87===../../images/prod_pipe_stacks.jpg|||3a70e6dc11cf2e87===../../images/prod_pipe_stacks.jpg|||9ee4bbfc935042df===../../images/prod_pipe_spiral.jpg|||1465f6884694614e===../../images/prod_pipe_flange.jpg">
+    (function () {
+      let lang = 'vi', activeId = null;
+      const d = document.getElementById('nav-drawer'), o = document.getElementById('open-nav-drawer'), c = document.getElementById('close-nav-drawer');
+      function openD() { d.showModal(); requestAnimationFrame(function () { requestAnimationFrame(function () { d.classList.add('is-open'); }); }); }
+      function closeD() { d.classList.remove('is-open'); setTimeout(function () { if (d.open) d.close(); }, 460); }
+      o.addEventListener('click', openD); c.addEventListener('click', closeD);
+      d.addEventListener('cancel', function (e) { e.preventDefault(); closeD(); }); d.addEventListener('click', function (e) { if (e.target === d) closeD(); });
+
+      const PRODUCTS = [
+        { id: 'hrc', code: 'NV-01 · HRC', img: 'https://lh3.googleusercontent.com/aida/ALJJyrBegv7xYjFbYU-Ah3VqZtx-32fJvHymtLvX5NyNRfMdHQeOzRpLv4k_PEI1pthXL1QAUWVT8GoNc3dPaugm8hQ8zfPVyjxh_n67FxjzLEuYpoKDeLG-uRcdsa23DwKDKWJ8-35hqGTia1XgOPmB--MWKMB2kglbAgk0-2PXzhl1Iewh8wFqUv0W-TCE0ERkkcdkwXZc2Gqqhxjzo-gCbooeYvHkq0FV3tDNsthm1EgbjM9T7Bf0nUSMaqKVx1Y', gallery: [
+          { src: 'https://lh3.googleusercontent.com/aida/ALJJyrBegv7xYjFbYU-Ah3VqZtx-32fJvHymtLvX5NyNRfMdHQeOzRpLv4k_PEI1pthXL1QAUWVT8GoNc3dPaugm8hQ8zfPVyjxh_n67FxjzLEuYpoKDeLG-uRcdsa23DwKDKWJ8-35hqGTia1XgOPmB--MWKMB2kglbAgk0-2PXzhl1Iewh8wFqUv0W-TCE0ERkkcdkwXZc2Gqqhxjzo-gCbooeYvHkq0FV3tDNsthm1EgbjM9T7Bf0nUSMaqKVx1Y', tag: 'NV-01 · HRC COILS' },
+          { src: 'https://lh3.googleusercontent.com/aida/ALJJyrDDYsyOVWA58Mv8UY2RQahimR_60F3Coz96zVNt_lafnH4vlXOpSc25cGZkK3BfZtaQfvdU3fahVo-7eaDRLu9dQliJKzcWwcbDGTzua4JstSzFyQlkhU4kBtFrR9lE-Pm4g1GwAV1cLXWlMG5qOxp_aiTAJklCucpwABwglu6lAT0DsXA2tVZ7jO9YIdtErCosHWL-YJfJgYfZGQ9IQP5MvgBajY2MUlFFN-sEAnEMcN4paVR_', tag: 'HRC · SS400 / SAE 1006' },
+          { src: 'https://lh3.googleusercontent.com/aida/ALJJyrAe0VqcXiqIKAAkIYxXcBtRab82bfr4P7YFsFidmIH1lajObbAH9GsaxhuIFpM7VhcSYDbTQm9Ms4OrRaff0Sre_fEWYgS5QkXLGjORV9g3Cg6gMwTgvLUekfZlerxrRx7IRei6mJ30O_urvqnqPXt3WEXQlLRwSG7cbcdvhiqodL811-E9T40rXwJoFGErP-Q9qDXgYPu4MZWqrv7JqqCfvp4rwG3FAUtXIbUWlrETVDOf2uvKdw', tag: 'HRC · DUNG SAI ±0.05 MM' }
+        ], vi: { title: 'Thép cuộn cán nóng (HRC)', desc: 'Sản xuất trên dây chuyền cán liên tục BOF, kiểm soát cơ tính đồng nhất.', standards: 'JIS G3101 SS400 · SAE 1006', dimensions: '1.2 – 16.0 mm · Khổ 900 – 1.550 mm', applications: 'Đóng tàu, ống thép, kết cấu nặng' }, en: { title: 'Hot-Rolled Coil (HRC)', desc: 'Produced on continuous BOF hot-strip lines with uniform mechanical properties.', standards: 'JIS G3101 SS400 · SAE 1006', dimensions: '1.2 – 16.0 mm · Width 900 – 1,550 mm', applications: 'Shipbuilding, pipes, heavy structures' } },
+        { id: 'rebar', code: 'NV-02 · REBAR', img: 'https://lh3.googleusercontent.com/aida/ALJJyrCy-AxgwBYV3_BQkD1vycZFzwQLNowrtIy88HIGiz8K0zaldgzSFe_DwDK5C5amF1c66_EHFsNx9SUc0XndHcNKrgSHUInRTSnqsutOGK_j3CbnFgfjAI3Xs5_Bg-9fGM_PeIwpa-43nFWLmXqkg1uoejoT2cOTfJaJgFfAq50ck-jaEEHVJGVhYBUsjRjIWcSxjTyeryQqjoQdD5_BVbc-N7uqKVaKTT-yoMC1QqPMHH4lRb_GCv22FgGO9dI', gallery: [
+          { src: 'https://lh3.googleusercontent.com/aida/ALJJyrCy-AxgwBYV3_BQkD1vycZFzwQLNowrtIy88HIGiz8K0zaldgzSFe_DwDK5C5amF1c66_EHFsNx9SUc0XndHcNKrgSHUInRTSnqsutOGK_j3CbnFgfjAI3Xs5_Bg-9fGM_PeIwpa-43nFWLmXqkg1uoejoT2cOTfJaJgFfAq50ck-jaEEHVJGVhYBUsjRjIWcSxjTyeryQqjoQdD5_BVbc-N7uqKVaKTT-yoMC1QqPMHH4lRb_GCv22FgGO9dI', tag: 'NV-02 · CB500V REBAR' },
+          { src: 'https://lh3.googleusercontent.com/aida/ALJJyrB_POluZIteyRi4Mtvj5RdmLTNIpQ4Q5Tv9OaOA6vXIgafr_3QTxBpuHPsIrBaoU3U31CeRrUpAGNM0XrKOyuQ-8J7lTWm0NCBKOmjibDFItk7Z6j8GddeARosKC-SsITnWS_V5pqfNQ1-LUeWRdQlkfi0JfaFGDZruqndSFqV8Z91AXQKxoYhRNNHzjhWPKpyJizbCLiBykEpNuOuqHC6XGLv6tPpVXHrHd4E3KTGefPK_pU2AMclMhn_PGA', tag: 'REBAR · BÓ THÉP THANH VẰN' },
+          { src: 'https://lh3.googleusercontent.com/aida/ALJJyrAtCl2CVOTIcxJvMee-doetqv51epHRHNYlVZJUB6VFe_-GhLZM_IdeoFkxgz3OW3JXYSELCvq6q93enFM4aNH6OYflZVYCChHIbLJ-uNt-Dr4lsujoFVr4b-Xf13rF6W0PEFELRuQ2e46mw9D_0iVoenhwIv8XJXZ5677A4S8w4a3LyWaoRJIQ2JrGtEXb4j1OsVPH75vfFeiAqcFUpgiPW-WYX-wx9u2GzmJLL1OHD1Q6JDzPHvcOs3bU', tag: 'REBAR · ĐỘ BÁM DÍNH CAO' }
+        ], vi: { title: 'Thép thanh vằn xây dựng', desc: 'Độ bền kéo vượt trội và chịu uốn dẻo cao cho cao ốc, cầu dây văng.', standards: 'TCVN 1651-2 · ASTM A615', dimensions: 'D10 – D40 mm · Dài 11,7 m', applications: 'Cầu vượt, cao ốc, hạ tầng' }, en: { title: 'Deformed Construction Rebar', desc: 'High tensile strength and seismic ductility for high-rise cores and bridges.', standards: 'TCVN 1651-2 · ASTM A615', dimensions: 'D10 – D40 mm · Length 11.7 m', applications: 'Bridges, towers, transit hubs' } },
+        { id: 'beams', code: 'NV-03 · BEAMS', img: 'https://lh3.googleusercontent.com/aida/ALJJyrDzqe7b1ILHEzwvjSiJwSEmvE9SXDr2yWfusUnaH7VjzISvOWq-nm_ZljR0BhJWoq7_Ic-16LqCUDSa2b92GQT3xrN-PoFgpZFfJKXE0G-g9n8xb3CkWKcLUeij0hZVuZ2V6f0Xv8qYS8YDaT09G0v4CPrHcZYycNwKawanonF5O8rsja0Lhy3V5KS2mwcd6hk1CgsAtg7D-hxr44kmkIsS7Dxs4IAAsu4dnmzUiDlvtFcYTa2oDjBTq1F9cBWi', gallery: [
+          { src: 'https://lh3.googleusercontent.com/aida/ALJJyrDzqe7b1ILHEzwvjSiJwSEmvE9SXDr2yWfusUnaH7VjzISvOWq-nm_ZljR0BhJWoq7_Ic-16LqCUDSa2b92GQT3xrN-PoFgpZFfJKXE0G-g9n8xb3CkWKcLUeij0hZVuZ2V6f0Xv8qYS8YDaT09G0v4CPrHcZYycNwKawanonF5O8rsja0Lhy3V5KS2mwcd6hk1CgsAtg7D-hxr44kmkIsS7Dxs4IAAsu4dnmzUiDlvtFcYTa2oDjBTq1F9cBWi', tag: 'NV-03 · THÉP HÌNH H / I' },
+          { src: 'https://lh3.googleusercontent.com/aida/ALJJyrD2BE6uX_hnYJzmToWLQpjPc-FSNZyAefhGOosuwWDuN61TefkA9NNZuDXszU8OacvQc1dMaSBifsovDmvezCm6zaTF9gurcZ2cuv40P87zsv12gTfMTn1olEPuwxEKihjJiXCSRjhtHd359ajR9zgPWZ4_cQFCfL-JNA9wuuC9249qL5zYOqvfnCNIn8L4ypec2krxNXGs85e4uVab573OthH0STT6idHKACnIrlK1RieBaK12MzQHQ7nk', tag: 'BEAMS · LIÊN KẾT KẾT CẤU' },
+          { src: 'https://lh3.googleusercontent.com/aida/ALJJyrCWsG3eAi40vmX8yFQfTcJfcJMUD9AlroLHXQxjNpcA0DRxNnXTb1L_c8COxBAL2hNqmiq1-jcxNNyhgmMXxBVGTUArAVhCM5zTPOKdqnXxfVB2_g1x73dx7-h4m4-CFL-1GDpJwLEk92Ka9XH5dx-6zgQY4-BmKYwWB27JehWsSe-OaNdMKFJ23-NXGbBmEfoKRskT7AjAB38GkD9FAX3DDKF-O0qK7Oc2QcUTj5-iSMqSOB9QIA', tag: 'BEAMS · KHUNG NHỊP LỚN' }
+        ], vi: { title: 'Thép hình chữ H, I, U, V', desc: 'Thép kết cấu tiết diện lớn cán nóng chính xác cho khung nhịp lớn.', standards: 'ASTM A992 · JIS SM490', dimensions: 'H100 – H900 · Dài 6 – 12 m', applications: 'Nhà xưởng, cầu thép, giàn khoan' }, en: { title: 'Structural H, I, U, V Beams', desc: 'Precision hot-rolled wide-flange structural sections for long-span frames.', standards: 'ASTM A992 · JIS SM490', dimensions: 'H100 – H900 · Length 6 – 12 m', applications: 'Plants, steel bridges, offshore' } },
+        { id: 'galvanized', code: 'NV-04 · COATED', img: 'https://lh3.googleusercontent.com/aida/ALJJyrCx3FUizWCsgxj0VI54hvc30932ynImqQxX365z4PxtVG9kDFp_8vcYXI9gi_ZBVC2I9XhgBIUYjTbRZMwVsqu8e4QUixAB01zuF9X1m2_W8_8ves8virWYoAEq6rrDJ7p6Lhc5jcGO1X8bG5FmnsHTKYLosa6hhZU5ceV1h_ToKRagw93k_ZFBWND-JWnUEPCVc9j7PQt2r-D-T4ulaMG2aY_FMbB6GLjic6mYAAQHLrJyZR8JN1nv8ofBfwFeq3wYHh8', gallery: [
+          { src: 'https://lh3.googleusercontent.com/aida/ALJJyrCx3FUizWCsgxj0VI54hvc30932ynImqQxX365z4PxtVG9kDFp_8vcYXI9gi_ZBVC2I9XhgBIUYjTbRZMwVsqu8e4QUixAB01zuF9X1m2_W8_8ves8virWYoAEq6rrDJ7p6Lhc5jcGO1X8bG5FmnsHTKYLosa6hhZU5ceV1h_ToKRagw93k_ZFBWND-JWnUEPCVc9j7PQt2r-D-T4ulaMG2aY_FMbB6GLjic6mYAAQHLrJyZR8JN1nv8ofBfwFeq3wYHh8', tag: 'NV-04 · TÔN MẠ Z275' },
+          { src: 'https://lh3.googleusercontent.com/aida/ALJJyrCGS8odspGe5J7svmMuF3YnxKdZmZR3v-6YOriwWA5Qk5b8JMSOFfPWybi6ieyskEvvwnm30YpJmj7zA1h3YP9Wg6hjY6pUrP33WefsfTQUabYKpB0NNQey_scZWTZ7sreza4crH_wnW7PGTIReIMETqIE4-DLUnqiQbeFYmdYQVeYQWAPZw_4tTR2b_6VSlDphKKCWuvDbIpa1AaMeRrarQA5pTOP_fZqOi2mxCz0uAaCzZdFH08Xw4TtFWG2OB10', tag: 'COATED · MẠ NHÚNG NÓNG NOF' },
+          { src: 'https://lh3.googleusercontent.com/aida/ALJJyrBTRxcEuY7kdgQ4W3uCFitXCGdBjuz01o22f6hi2cSsjBZ-so9Nhfr0UTXJZ9mB2BDAxsMwd2w0q87_SMPebV-1VMMagkjIleMv5F8WuBBLwrB9LGuiOwp_2XHr4J-a_wZ1WTPw-7d8bl-Nv63hJAp4LZ8Ya1REJYTUaaZvp4AzM8oO-l9ODQnMyMSvWMyLAN29hZEsLL_0eGvnoHHXPKFfsYv1Mpr_Jo-vz2j9cYAWWmNjY-2TPC_uYpW2jlvildg', tag: 'COATED · XÀ GỒ & MÁI LỢP' }
+        ], vi: { title: 'Tôn mạ kẽm & hợp kim', desc: 'Công nghệ mạ nhúng nóng NOF chống ăn mòn vượt trội vùng biển.', standards: 'JIS G3302 · ASTM A653', dimensions: '0.25 – 3.2 mm · Z120 – Z275', applications: 'Lợp mái, xà gồ, vỏ thiết bị' }, en: { title: 'Galvanized & Al-Zn Steel', desc: 'Continuous NOF hot-dip metallic coating for coastal environments.', standards: 'JIS G3302 · ASTM A653', dimensions: '0.25 – 3.2 mm · Z120 – Z275', applications: 'Roofing, purlins, HVAC' } },
+        { id: 'pipes', code: 'NV-05 · PIPES', img: 'https://lh3.googleusercontent.com/aida/ALJJyrB8CSm-2VO6xKPpAQBrbKkRIXYmBBpQfLL57HnAFzb3K5mn2ArE9DG1YQmSssChtGgTkcsOYtEIhlDkxHerPBbzeOYaa800TkxlPo2tHMq9mdAM0uC7BorvbNvsijNSjpQlNXFXuobMgApoJNpwfWgRj93aWCOYlhl19_xSeStmyvAQXNmx3nVxTwwAbmUrOQq1YiL49KJneTUs9BBwp7xn0v-cmAaYc5Xrx6DcGTjxIrND0fnibunBDAc', gallery: [
+          { src: 'https://lh3.googleusercontent.com/aida/ALJJyrB8CSm-2VO6xKPpAQBrbKkRIXYmBBpQfLL57HnAFzb3K5mn2ArE9DG1YQmSssChtGgTkcsOYtEIhlDkxHerPBbzeOYaa800TkxlPo2tHMq9mdAM0uC7BorvbNvsijNSjpQlNXFXuobMgApoJNpwfWgRj93aWCOYlhl19_xSeStmyvAQXNmx3nVxTwwAbmUrOQq1YiL49KJneTUs9BBwp7xn0v-cmAaYc5Xrx6DcGTjxIrND0fnibunBDAc', tag: 'NV-05 · API 5L PIPES' },
+          { src: 'https://lh3.googleusercontent.com/aida/ALJJyrCf7bYjJcQFl1DPMw77Ie3S-hCjvD_Jg0IkNcNzGaVVlFPVXiZDds-TjfelnrwxmITQh8tV0zixEwRfXR-JbgMWo-zXQoxpuO9C5mta_DXReUuYiAhNefjhkm7iflpAiSGRgU4MGkz9YwVOsvuH1JGptXyPtH7SLVldCgJ2Zt0QTdaslbXc61z7jUD0frT9zJGbdo0NjVhugiptHcHI17ngcpwJj18PrXKtolUO3vG991PAWDY1eRHu1A', tag: 'PIPES · ỐNG HÀN XOẮN SAW' },
+          { src: 'https://lh3.googleusercontent.com/aida/ALJJyrDIEXPEJODpOHshdEXrt-5WCdrIIFjAMpuYoZub0p3bTe1EWy2Np1Y8JbMl12paEJRyH24q2nqlJOwR0Lq3vuokr7V7Mnx8VFYY0t8PZdAUzrUiSusveTaYocKNElrZZEjfqfnqN35ks9u57dAXKokMtHsFP_1tcSlJELh2PyV4-ZcURS2A4Cki1T3H4HX5NATKZ7V-_mRGsE66T7ulRHhLmjgYqzhm1VigbAbO_d_ikImiPFtcEtqrvw', tag: 'PIPES · SIÊU ÂM 100% MỐI HÀN' }
+        ], vi: { title: 'Ống thép hàn công nghiệp', desc: 'Ống hàn ERW & SAW siêu âm 100% mối hàn cho đường ống áp lực cao.', standards: 'API 5L · ASTM A53', dimensions: 'Ø21.3 – Ø1.219 mm', applications: 'Dẫn dầu khí, cọc ống, giàn' }, en: { title: 'Industrial Welded Pipes', desc: 'ERW and spiral SAW welded pipes with 100% ultrasonic seam inspection.', standards: 'API 5L · ASTM A53', dimensions: 'OD 21.3 – 1,219 mm', applications: 'Pipelines, piling, space frames' } }
+      ];
+      const ov = document.getElementById('catalog-overview'), dp = document.getElementById('product-detail-panel');
+      const track = document.getElementById('mobile-prod-track'), badgeEl = document.getElementById('mobile-prod-badge'), sliderEl = document.getElementById('mobile-prod-slider');
+      let slides = [], slideIdx = 0, slideTimer = null, touchStartX = 0;
+
+      function renderSlider(items) {
+        slides = items;
+        slideIdx = 0;
+        track.innerHTML = items.map(function (s) {
+          return '<div class="w-full h-full shrink-0"><img src="' + s.src + '" alt="' + s.tag + '" class="w-full h-full object-cover steel-img-tone"></div>';
+        }).join('');
+        goToSlide(0);
+        restartAutoSlide();
+      }
+      function goToSlide(idx) {
+        if (!slides.length) return;
+        slideIdx = (idx + slides.length) % slides.length;
+        track.style.transform = 'translateX(-' + (slideIdx * 100) + '%)';
+        badgeEl.textContent = slides[slideIdx].tag;
+      }
+      function restartAutoSlide() {
+        clearInterval(slideTimer);
+        slideTimer = setInterval(function () { goToSlide(slideIdx + 1); }, 3400);
+      }
+      function getOverviewSlides() {
+        return PRODUCTS.map(function (p) { return { src: p.img, tag: p.code + ' · ' + p[lang].title }; });
+      }
+      document.getElementById('prod-slide-prev').addEventListener('click', function () { goToSlide(slideIdx - 1); restartAutoSlide(); });
+      document.getElementById('prod-slide-next').addEventListener('click', function () { goToSlide(slideIdx + 1); restartAutoSlide(); });
+      sliderEl.addEventListener('touchstart', function (e) { touchStartX = e.changedTouches[0].clientX; }, { passive: true });
+      sliderEl.addEventListener('touchend', function (e) {
+        const dx = e.changedTouches[0].clientX - touchStartX;
+        if (Math.abs(dx) > 36) { goToSlide(dx < 0 ? slideIdx + 1 : slideIdx - 1); restartAutoSlide(); }
+      }, { passive: true });
+      renderSlider(getOverviewSlides());
+
+      function fill(p) {
+        const cp = p[lang];
+        document.getElementById('detail-code-badge').textContent = p.code;
+        document.getElementById('detail-title').textContent = cp.title;
+        document.getElementById('detail-desc').textContent = cp.desc;
+        document.getElementById('detail-standards').textContent = cp.standards;
+        document.getElementById('detail-dimensions').textContent = cp.dimensions;
+        document.getElementById('detail-applications').textContent = cp.applications;
+        renderSlider(p.gallery);
+      }
+      function openProd(id) {
+        const p = PRODUCTS.find(function (x) { return x.id === id; }); if (!p) return;
+        activeId = id; fill(p);
+        ov.classList.add('is-hidden'); ov.setAttribute('aria-hidden', 'true');
+        dp.classList.remove('is-closed'); dp.classList.add('is-open'); dp.setAttribute('aria-hidden', 'false');
+      }
+      function closeProd() {
+        activeId = null;
+        dp.classList.remove('is-open'); dp.classList.add('is-closed'); dp.setAttribute('aria-hidden', 'true');
+        renderSlider(getOverviewSlides());
+        setTimeout(function () { ov.classList.remove('is-hidden'); ov.setAttribute('aria-hidden', 'false'); }, 120);
+      }
+      document.querySelectorAll('.prod-item-btn').forEach(function (b) { b.addEventListener('click', function () { openProd(b.getAttribute('data-prod-id')); }); });
+      document.getElementById('detail-back-btn').addEventListener('click', closeProd);
+      document.getElementById('detail-next-btn').addEventListener('click', function () { const i = PRODUCTS.findIndex(function (p) { return p.id === activeId; }); openProd(PRODUCTS[(i + 1) % PRODUCTS.length].id); });
+
+      const I18N = {
+        vi: { eyebrow: 'SẢN PHẨM · 03 / 07', headline: 'Hệ sinh thái thép kết cấu & công nghiệp.', back: 'Danh mục', std: 'Tiêu chuẩn', dim: 'Quy cách', app: 'Ứng dụng', rfq: 'Báo giá', next: 'Tiếp theo', nav01: 'Trang chủ', nav02: 'Giới thiệu', nav03: 'Sản phẩm', nav04: 'Năng lực sản xuất', nav05: 'Dự án', nav06: 'Tin tức & Tuyển dụng', nav07: 'Liên hệ', drawerQuote: 'Báo giá' },
+        en: { eyebrow: 'PRODUCTS · 03 / 07', headline: 'Structural & industrial steel ecosystem.', back: 'Catalog', std: 'Standards', dim: 'Dimensions', app: 'Applications', rfq: 'Quote', next: 'Next', nav01: 'Home', nav02: 'About Us', nav03: 'Products', nav04: 'Capabilities', nav05: 'Projects', nav06: 'News & Careers', nav07: 'Contact', drawerQuote: 'Quote' }
+      };
+      const btnVi = document.getElementById('lang-vi'), btnEn = document.getElementById('lang-en');
+      function setLang(l) {
+        lang = l; document.documentElement.lang = l;
+        const t = I18N[l];
+        document.getElementById('prod-eyebrow').textContent = t.eyebrow;
+        document.getElementById('prod-headline').textContent = t.headline;
+        document.getElementById('detail-back-label').textContent = t.back;
+        document.getElementById('spec-lbl-std').textContent = t.std;
+        document.getElementById('spec-lbl-dim').textContent = t.dim;
+        document.getElementById('spec-lbl-app').textContent = t.app;
+        document.getElementById('detail-rfq-label').textContent = t.rfq;
+        document.getElementById('detail-next-label').textContent = t.next;
+        document.querySelectorAll('.prod-item-btn').forEach(function (b) { const p = PRODUCTS.find(function (x) { return x.id === b.getAttribute('data-prod-id'); }); if (p) b.querySelector('.prod-item-title').textContent = p[l].title; });
+        if (activeId) fill(PRODUCTS.find(function (x) { return x.id === activeId; }));
+        else renderSlider(getOverviewSlides());
+        document.querySelectorAll('[data-i18n]').forEach(function (el) { const k = el.getAttribute('data-i18n'); if (t[k]) el.textContent = t[k]; });
+        btnVi.className = l === 'vi' ? 'px-3 h-full text-light-primary bg-light-surface-container transition-colors' : 'px-3 h-full text-light-on-surface-variant hover:text-light-primary transition-colors';
+        btnEn.className = l === 'en' ? 'px-3 h-full text-light-primary bg-light-surface-container transition-colors' : 'px-3 h-full text-light-on-surface-variant hover:text-light-primary transition-colors';
+      }
+      btnVi.addEventListener('click', function () { setLang('vi'); });
+      btnEn.addEventListener('click', function () { setLang('en'); });
+    })();
+  </script>
+
+
+</body></html>

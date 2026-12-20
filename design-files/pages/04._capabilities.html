@@ -1,0 +1,779 @@
+<!DOCTYPE html><html lang="vi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>04. Capabilities — NAM LONG STEEL</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'architectural-white': '#F7F8F9',
+        'steel-mist': '#E9EEF2',
+        'forge-charcoal': '#11151A',
+        'marine-slate': '#0B4F6C',
+        'brushed-steel': '#CBD4DC',
+        'mill-scale': '#9E6B43',
+        'light-primary': '#0B4F6C',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E3F3FF',
+        'light-on-primary-container': '#00344A',
+        'light-secondary': '#82542E',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEDE3',
+        'light-on-secondary-container': '#4C2704',
+        'light-surface': '#F7F8F9',
+        'light-surface-container-low': '#EFF3F6',
+        'light-surface-container': '#E9EEF2',
+        'light-surface-container-high': '#E0E6EC',
+        'light-on-surface': '#11151A',
+        'light-on-surface-variant': '#41484D',
+        'light-outline': '#71787E',
+        'light-outline-variant': '#CBD4DC',
+        'dark-primary': '#97CDEF',
+        'dark-on-primary': '#00344A',
+        'dark-primary-container': '#0B4F6C',
+        'dark-on-primary-container': '#E3F3FF',
+        'dark-secondary': '#F8BA8B',
+        'dark-on-secondary': '#4C2704',
+        'dark-secondary-container': '#6A3F1B',
+        'dark-on-secondary-container': '#FFDCC4',
+        'dark-surface': '#11151A',
+        'dark-surface-container-low': '#181C21',
+        'dark-surface-container': '#1C2127',
+        'dark-surface-container-high': '#262B33',
+        'dark-on-surface': '#F7F8F9',
+        'dark-on-surface-variant': '#CBD4DC',
+        'dark-outline': '#8A9298',
+        'dark-outline-variant': '#2E3640',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '2px',
+        'md': '4px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'gutter-2xl': '48px',
+        'section-sm': '64px',
+        'section-lg': '112px',
+        'page-margin': '48px',
+      },
+      fontFamily: {
+        'display': ['"Alata"', 'sans-serif'],
+        'headline': ['"Alata"', 'sans-serif'],
+        'title': ['"Roboto"', 'sans-serif'],
+        'body': ['"Roboto"', 'sans-serif'],
+        'label': ['"Roboto"', 'sans-serif'],
+        'mono': ['"Roboto"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['64px', { lineHeight: '68px', letterSpacing: '-1.5px', fontWeight: '400' }],
+        'display-xl-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-1.0px', fontWeight: '400' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '400' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.6px', fontWeight: '400' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.3px', fontWeight: '400' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '400' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '1.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '1.4px', fontWeight: '600' }],
+        'mono-metric': ['28px', { lineHeight: '32px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'mono-code': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'chevron-reveal': '500ms',
+        'drawer-enter': '280ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'chevron-reveal': '0ms',
+        'drawer-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'chevron-reveal': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'drawer-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <script>
+    if (window.tailwind && window.tailwind.config && window.tailwind.config.theme && window.tailwind.config.theme.extend) {
+      window.tailwind.config.theme.extend.fontFamily = {
+        display: ['"Alata"', 'sans-serif'],
+        headline: ['"Alata"', 'sans-serif'],
+        title: ['"Roboto"', 'sans-serif'],
+        body: ['"Roboto"', 'sans-serif'],
+        label: ['"Roboto"', 'sans-serif'],
+        mono: ['"Roboto"', 'sans-serif'],
+      };
+    }
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Alata&amp;family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    #nav-drawer {
+      margin: 0 0 0 auto;
+      transform: translateX(100%);
+      opacity: 0;
+      box-shadow: -24px 0 64px rgba(17, 21, 26, 0.14);
+      transition: transform 0.52s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.42s cubic-bezier(0.16, 1, 0.3, 1);
+      will-change: transform, opacity;
+    }
+    #nav-drawer.is-open {
+      transform: translateX(0);
+      opacity: 1;
+    }
+    #nav-drawer::backdrop {
+      background-color: rgba(17, 21, 26, 0);
+      backdrop-filter: blur(0px);
+      -webkit-backdrop-filter: blur(0px);
+      transition: background-color 0.46s cubic-bezier(0.16, 1, 0.3, 1), backdrop-filter 0.46s ease, -webkit-backdrop-filter 0.46s ease;
+    }
+    #nav-drawer.is-open::backdrop {
+      background-color: rgba(17, 21, 26, 0.46);
+      backdrop-filter: blur(5px);
+      -webkit-backdrop-filter: blur(5px);
+    }
+    .drawer-nav-item {
+      opacity: 0;
+      transform: translateX(18px);
+      transition: transform 0.46s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.38s ease, background-color 0.25s ease, border-color 0.25s ease;
+    }
+    #nav-drawer.is-open .drawer-nav-item { opacity: 1; transform: translateX(0); }
+    #nav-drawer.is-open .drawer-nav-item:nth-child(1) { transition-delay: 45ms; }
+    #nav-drawer.is-open .drawer-nav-item:nth-child(2) { transition-delay: 75ms; }
+    #nav-drawer.is-open .drawer-nav-item:nth-child(3) { transition-delay: 105ms; }
+    #nav-drawer.is-open .drawer-nav-item:nth-child(4) { transition-delay: 135ms; }
+    #nav-drawer.is-open .drawer-nav-item:nth-child(5) { transition-delay: 165ms; }
+    #nav-drawer.is-open .drawer-nav-item:nth-child(6) { transition-delay: 195ms; }
+    #nav-drawer.is-open .drawer-nav-item:nth-child(7) { transition-delay: 225ms; }
+    .bg-technical-grid {
+      background-image:
+        linear-gradient(to right, rgba(11, 79, 108, 0.045) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(11, 79, 108, 0.045) 1px, transparent 1px),
+        linear-gradient(to right, rgba(11, 79, 108, 0.02) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(11, 79, 108, 0.02) 1px, transparent 1px);
+      background-size: 96px 96px, 96px 96px, 24px 24px, 24px 24px;
+      background-position: -1px -1px;
+    }
+    .bg-steel-atmosphere {
+      background:
+        radial-gradient(circle at 82% 28%, rgba(11, 79, 108, 0.065) 0%, rgba(233, 238, 242, 0.45) 42%, transparent 74%),
+        linear-gradient(135deg, #F7F8F9 0%, #F1F4F7 55%, #E9EEF2 100%);
+    }
+    @keyframes scrollArrowDrop {
+      0% { transform: translateY(-6px); opacity: 0; }
+      22% { transform: translateY(-2px); opacity: 1; }
+      72% { transform: translateY(7px); opacity: 1; }
+      100% { transform: translateY(12px); opacity: 0; }
+    }
+    .animate-scroll-drop {
+      animation: scrollArrowDrop 2s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+    .about-slide-photo {
+      filter: saturate(0.74) contrast(1.03) brightness(1.03);
+    }
+    .bento-stage {
+      transition: opacity 0.26s cubic-bezier(0.22, 1, 0.36, 1), transform 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .bento-stage.is-switching {
+      opacity: 0;
+      transform: scale(0.985);
+    }
+    .cap-item-btn {
+      transition: background-color 0.24s ease, border-color 0.24s ease;
+    }
+    .cap-item-btn.is-active {
+      background-color: rgba(233, 238, 242, 0.72);
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-marine-slate selection:text-light-on-primary">
+
+  <div class="relative min-h-[1024px] w-full bg-steel-atmosphere overflow-hidden flex flex-col justify-between" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Subtle Architectural & Engineering Background Layer -->
+    <div class="absolute inset-0 pointer-events-none z-0 overflow-hidden" aria-hidden="true">
+      <div class="absolute inset-0 bg-technical-grid" style="-webkit-mask-image: radial-gradient(ellipse 85% 80% at 50% 45%, #000 35%, transparent 100%); mask-image: radial-gradient(ellipse 85% 80% at 50% 45%, #000 35%, transparent 100%);"></div>
+      <svg class="absolute inset-0 w-full h-full" viewBox="0 0 1280 800" preserveAspectRatio="xMidYMid slice" fill="none">
+        <line x1="80" y1="0" x2="80" y2="800" stroke="#0B4F6C" stroke-opacity="0.08" stroke-width="1"></line>
+        <line x1="540" y1="0" x2="540" y2="800" stroke="#0B4F6C" stroke-opacity="0.06" stroke-width="1" stroke-dasharray="4 6"></line>
+        <line x1="1200" y1="0" x2="1200" y2="800" stroke="#0B4F6C" stroke-opacity="0.08" stroke-width="1"></line>
+        <line x1="0" y1="92" x2="1280" y2="92" stroke="#0B4F6C" stroke-opacity="0.06" stroke-width="1"></line>
+        <line x1="0" y1="712" x2="1280" y2="712" stroke="#0B4F6C" stroke-opacity="0.06" stroke-width="1"></line>
+        <polyline points="420,92 540,212 420,332" stroke="#9E6B43" stroke-opacity="0.12" stroke-width="1"></polyline>
+        <polyline points="444,92 564,212 444,332" stroke="#0B4F6C" stroke-opacity="0.08" stroke-width="1"></polyline>
+        <line x1="0" y1="620" x2="360" y2="260" stroke="#0B4F6C" stroke-opacity="0.05" stroke-width="1"></line>
+        <g stroke="#0B4F6C" stroke-opacity="0.22" stroke-width="1">
+          <path d="M75 92H85M80 87V97"></path>
+          <path d="M535 92H545M540 87V97"></path>
+          <path d="M75 712H85M80 707V717"></path>
+          <path d="M535 712H545M540 707V717"></path>
+          <path d="M1195 92H1205M1200 87V97"></path>
+          <path d="M1195 712H1205M1200 707V717"></path>
+        </g>
+      </svg>
+    </div>
+
+    <!-- Left Scrollytelling Page Indicator Dots -->
+    <nav aria-label="Tiến trình trang" class="hidden lg:flex flex-col items-center gap-3 absolute left-6 top-1/2 -translate-y-1/2 z-20">
+      <a href="../home/TrangChu.html" title="01 — Trang chủ" class="w-1.5 h-1.5 rounded-full bg-light-outline-variant hover:bg-light-primary hover:scale-125 transition-all duration-200"><span class="sr-only">01 — Trang chủ</span></a>
+      <a href="../about/GioiThieu.html" title="02 — Giới thiệu" class="w-1.5 h-1.5 rounded-full bg-light-outline-variant hover:bg-light-primary hover:scale-125 transition-all duration-200"><span class="sr-only">02 — Giới thiệu</span></a>
+      <a href="../products/SanPham.html" title="03 — Sản phẩm" class="w-1.5 h-1.5 rounded-full bg-light-outline-variant hover:bg-light-primary hover:scale-125 transition-all duration-200"><span class="sr-only">03 — Sản phẩm</span></a>
+      <a href="../capabilities/NangLucSanXuat.html" aria-current="page" title="04 — Năng lực sản xuất" class="w-3 h-3 rounded-full bg-light-primary ring-4 ring-light-primary/15 transition-all duration-200"><span class="sr-only">04 — Năng lực sản xuất</span></a>
+      <a href="../projects/DuAn.html" title="05 — Dự án" class="w-1.5 h-1.5 rounded-full bg-light-outline-variant hover:bg-light-primary hover:scale-125 transition-all duration-200"><span class="sr-only">05 — Dự án</span></a>
+      <a href="../news-careers/TinTucTuyenDung.html" title="06 — Tin tức &amp; Tuyển dụng" class="w-1.5 h-1.5 rounded-full bg-light-outline-variant hover:bg-light-primary hover:scale-125 transition-all duration-200"><span class="sr-only">06 — Tin tức &amp; Tuyển dụng</span></a>
+      <a href="../contact/LienHe.html" title="07 — Liên hệ" class="w-1.5 h-1.5 rounded-full bg-light-outline-variant hover:bg-light-primary hover:scale-125 transition-all duration-200"><span class="sr-only">07 — Liên hệ</span></a>
+      <a href="../projects/DuAn.html" title="Công trình tiêu biểu · Cuộn để khám phá" aria-label="Cuộn xuống trang Dự án" class="mt-1 inline-flex items-center justify-center w-4 h-5 overflow-hidden text-light-primary/75 hover:text-light-primary transition-colors">
+        <span class="material-symbols-outlined text-[14px] leading-none animate-scroll-drop" aria-hidden="true">south</span>
+      </a>
+    </nav>
+
+    <!-- Right Capabilities 2-Column Full-Height Bento Grid -->
+    <div id="cap-bento-shell" class="hidden lg:block absolute inset-y-0 right-0 w-[54%] pr-page-margin pt-20 pb-12 z-10">
+      <div id="cap-bento-grid" class="bento-stage grid grid-cols-12 gap-3 w-full h-full">
+
+        <!-- Column 1: Main Machinery Hero + Output Metric -->
+        <div class="col-span-7 flex flex-col gap-3 h-full min-h-0">
+          <div class="group relative flex-[3] min-h-0">
+            <div class="absolute -top-2 -right-2 inset-0 border border-light-outline-variant/75 rounded-sm pointer-events-none"></div>
+            <div class="relative w-full h-full bg-light-surface-container overflow-hidden border border-light-outline-variant" style="clip-path: polygon(0 0, 100% 0, 100% calc(100% - 36px), calc(100% - 36px) 100%, 0 100%);">
+              <img id="bento-hero-img" src="images/image_1.png" alt="Lò điện hồ quang Danieli (Ý)" class="w-full h-full object-cover object-center about-slide-photo transition-transform duration-700 ease-out group-hover:scale-[1.03]">
+              <div class="absolute inset-0 bg-marine-slate/5 mix-blend-multiply pointer-events-none"></div>
+            </div>
+            <div class="absolute bottom-3 left-3 z-10 bg-light-surface border border-light-outline-variant px-2.5 py-1 flex items-center gap-2 translate-y-3 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-500 ease-out pointer-events-none">
+              <span class="w-1.5 h-1.5 bg-mill-scale rounded-sm shrink-0"></span>
+              <span id="bento-hero-badge" class="font-mono text-[10px] leading-tight uppercase tracking-wider text-light-on-surface tabular-nums">DANIELI (Ý) · LÒ ĐIỆN HỒ QUANG EAF</span>
+            </div>
+          </div>
+
+          <div class="relative flex-1 min-h-0 overflow-hidden bg-light-surface-container border border-light-outline-variant p-4 flex flex-col justify-between rounded-sm">
+            <img id="bento-metric-bg" src="images/image_2.png" alt aria-hidden="true" class="absolute inset-0 w-full h-full object-cover about-slide-photo opacity-45 scale-105 pointer-events-none">
+            <div class="absolute inset-0 bg-light-surface/75 backdrop-blur-[2px] pointer-events-none"></div>
+            <div class="relative z-10 flex items-center justify-between gap-2">
+              <span id="bento-metric-eyebrow" class="font-label text-label-sm uppercase tracking-widest text-light-secondary">SẢN LƯỢNG</span>
+              <span class="w-2 h-2 bg-mill-scale rounded-sm shrink-0"></span>
+            </div>
+            <div class="relative z-10 flex-1 flex flex-col items-center justify-center text-center gap-1.5 pb-1">
+              <span id="bento-metric-val" class="font-mono text-[2.35rem] leading-none font-bold tracking-tight text-light-primary tabular-nums">3.8M MT</span>
+              <span id="bento-metric-lbl" class="font-label text-label-sm text-light-on-surface-variant tracking-wide">Phôi &amp; thép cán/năm</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Column 2: 4 Stacked Product & Process Bento Tiles -->
+        <div class="col-span-5 grid grid-rows-4 gap-3 h-full min-h-0">
+          <figure class="group relative w-full h-full overflow-hidden bg-light-surface-container border border-light-outline-variant/80 rounded-sm">
+            <img id="bento-t1-img" src="images/image_3.png" alt="Phôi thép luyện lò điện Danieli" class="w-full h-full object-cover about-slide-photo transition-transform duration-700 ease-out group-hover:scale-[1.04]">
+            <div class="absolute inset-0 bg-marine-slate/5 mix-blend-multiply pointer-events-none"></div>
+            <figcaption id="bento-t1-tag" class="absolute bottom-0 left-0 z-10 bg-light-surface border-t border-r border-light-outline-variant px-2 py-0.5 font-mono text-[10px] leading-tight uppercase tracking-wider text-light-on-surface translate-y-full opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-500 ease-out">PHÔI THÉP BOF/EAF</figcaption>
+          </figure>
+
+          <figure class="group relative w-full h-full overflow-hidden bg-light-surface-container border border-light-outline-variant/80 rounded-sm">
+            <img id="bento-t3-img" src="images/image_4.png" alt="Thép thanh vằn CB500V" class="w-full h-full object-cover about-slide-photo transition-transform duration-700 ease-out group-hover:scale-[1.04]">
+            <div class="absolute inset-0 bg-marine-slate/5 mix-blend-multiply pointer-events-none"></div>
+            <figcaption id="bento-t3-tag" class="absolute bottom-0 left-0 z-10 bg-light-surface border-t border-r border-light-outline-variant px-2 py-0.5 font-mono text-[10px] leading-tight uppercase tracking-wider text-light-on-surface translate-y-full opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-500 ease-out">THÉP THANH CB500V</figcaption>
+          </figure>
+
+          <figure class="group relative w-full h-full overflow-hidden bg-light-surface-container border border-light-outline-variant/80 rounded-sm">
+            <img id="bento-t4-img" src="images/image_5.png" alt="Thép cuộn cán nóng HRC" class="w-full h-full object-cover about-slide-photo transition-transform duration-700 ease-out group-hover:scale-[1.04]">
+            <div class="absolute inset-0 bg-marine-slate/5 mix-blend-multiply pointer-events-none"></div>
+            <figcaption id="bento-t4-tag" class="absolute bottom-0 left-0 z-10 bg-light-surface border-t border-r border-light-outline-variant px-2 py-0.5 font-mono text-[10px] leading-tight uppercase tracking-wider text-light-on-surface translate-y-full opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-500 ease-out">CUỘN HRC · SS400</figcaption>
+          </figure>
+
+          <figure class="group relative w-full h-full overflow-hidden bg-light-surface-container border border-light-outline-variant/80 rounded-sm">
+            <img id="bento-t5-img" src="images/image_6.png" alt="Thép hình kết cấu H / I" class="w-full h-full object-cover about-slide-photo transition-transform duration-700 ease-out group-hover:scale-[1.04]">
+            <div class="absolute inset-0 bg-marine-slate/5 mix-blend-multiply pointer-events-none"></div>
+            <figcaption id="bento-t5-tag" class="absolute bottom-0 left-0 z-10 bg-light-surface border-t border-r border-light-outline-variant px-2 py-0.5 font-mono text-[10px] leading-tight uppercase tracking-wider text-light-on-surface translate-y-full opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-500 ease-out">THÉP HÌNH H · A992</figcaption>
+          </figure>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Top Header -->
+    <header class="relative z-20 flex items-center justify-between px-gutter-xl lg:px-page-margin pt-gutter-xl">
+      <a href="../home/TrangChu.html" class="inline-flex items-center gap-gutter-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+        <svg width="32" height="24" viewBox="0 0 32 24" fill="none" aria-hidden="true" class="text-light-primary">
+          <polygon points="0,0 12,0 22,12 12,24 0,24 10,12" fill="currentColor"></polygon>
+          <polygon points="16,0 22,0 32,12 22,24 16,24 26,12" fill="#9E6B43"></polygon>
+        </svg>
+        <div class="flex flex-col">
+          <span class="font-headline text-title-md tracking-widest uppercase text-light-on-surface" data-design-text-token="title-md">NAM LONG</span>
+          <span class="font-mono text-mono-code uppercase text-light-on-surface-variant" data-design-text-token="mono-code">STEEL</span>
+        </div>
+      </a>
+
+      <div class="flex items-center gap-gutter-sm">
+        <div role="group" aria-label="Chọn ngôn ngữ" class="inline-flex items-center h-10 border border-light-outline-variant rounded-sm bg-light-surface font-label text-label-sm tracking-widest">
+          <button id="lang-vi" type="button" data-lang="vi" class="px-3 h-full text-light-primary bg-light-surface-container transition-colors">VI</button>
+          <span class="w-px h-4 bg-light-outline-variant" aria-hidden="true"></span>
+          <button id="lang-en" type="button" data-lang="en" class="px-3 h-full text-light-on-surface-variant hover:text-light-primary transition-colors">EN</button>
+        </div>
+
+        <button id="open-nav-drawer" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Mở danh mục điều hướng" class="inline-flex items-center justify-center w-10 h-10 border border-light-outline-variant text-light-on-surface rounded-sm hover:border-light-primary hover:text-light-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Left Editorial Content: Interactive Technology & Capacity Links -->
+    <main class="relative z-20 flex-1 grid grid-cols-1 lg:grid-cols-12 items-center px-gutter-xl lg:pl-20 lg:pr-page-margin py-gutter-lg gap-gutter-xl">
+      <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+        <div class="inline-flex items-center gap-3 self-start">
+          <span class="w-6 h-0.5 bg-mill-scale" aria-hidden="true"></span>
+          <span id="cap-eyebrow" class="font-label text-label-sm uppercase tracking-widest text-light-secondary">NĂNG LỰC · CÔNG NGHỆ &amp; DÂY CHUYỀN</span>
+        </div>
+
+        <h1 id="cap-headline" data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-headline text-display-lg-mobile lg:text-display-lg text-light-on-surface text-balance">Dây chuyền liên hợp vượt chuẩn thị trường.</h1>
+
+        <p id="cap-lead" class="font-body text-body-md text-light-on-surface-variant max-w-md text-pretty" data-design-text-token="body-md">Tổ hợp thiết bị đồng bộ từ Ý, Đức và Nhật Bản cho phép kiểm soát dung sai ±0.05 mm và xuất khẩu trực tiếp qua cảng nước sâu.</p>
+
+        <!-- 4 Interactive Machinery & Technology Pillars -->
+        <div class="flex flex-col divide-y divide-light-outline-variant border-y border-light-outline-variant">
+          <button type="button" data-cap-id="danieli" class="cap-item-btn is-active group w-full py-gutter-sm px-2 -mx-2 rounded-sm flex items-center justify-between gap-gutter-md text-left hover:bg-light-surface-container/60 focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+            <span class="cap-item-title font-title text-title-md text-light-primary group-hover:translate-x-1 transition-all duration-300" data-design-text-token="title-md">Lò điện hồ quang Danieli (Ý)</span>
+            <span class="inline-flex items-center gap-2 shrink-0">
+              <span class="font-mono text-mono-code text-light-primary tabular-nums" data-design-text-token="mono-code">EAF · 3.8M MT/NĂM</span>
+              <span class="material-symbols-outlined text-title-md text-light-primary group-hover:translate-x-0.5 transition-transform duration-300" aria-hidden="true">arrow_forward</span>
+            </span>
+          </button>
+
+          <button type="button" data-cap-id="sms" class="cap-item-btn group w-full py-gutter-sm px-2 -mx-2 rounded-sm flex items-center justify-between gap-gutter-md text-left hover:bg-light-surface-container/60 focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+            <span class="cap-item-title font-title text-title-md text-light-on-surface group-hover:text-light-primary group-hover:translate-x-1 transition-all duration-300" data-design-text-token="title-md">Dây chuyền cán nóng SMS (Đức)</span>
+            <span class="inline-flex items-center gap-2 shrink-0">
+              <span class="font-mono text-mono-code text-light-primary tabular-nums" data-design-text-token="mono-code">6 GIÁ CÁN · ±0.05 MM</span>
+              <span class="material-symbols-outlined text-title-md text-light-primary/60 group-hover:text-light-primary group-hover:translate-x-0.5 transition-all duration-300" aria-hidden="true">arrow_forward</span>
+            </span>
+          </button>
+
+          <button type="button" data-cap-id="nof" class="cap-item-btn group w-full py-gutter-sm px-2 -mx-2 rounded-sm flex items-center justify-between gap-gutter-md text-left hover:bg-light-surface-container/60 focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+            <span class="cap-item-title font-title text-title-md text-light-on-surface group-hover:text-light-primary group-hover:translate-x-1 transition-all duration-300" data-design-text-token="title-md">Dây chuyền mạ nhúng nóng NOF (Nhật)</span>
+            <span class="inline-flex items-center gap-2 shrink-0">
+              <span class="font-mono text-mono-code text-light-primary tabular-nums" data-design-text-token="mono-code">Z275 / AZ150</span>
+              <span class="material-symbols-outlined text-title-md text-light-primary/60 group-hover:text-light-primary group-hover:translate-x-0.5 transition-all duration-300" aria-hidden="true">arrow_forward</span>
+            </span>
+          </button>
+
+          <button type="button" data-cap-id="ndt" class="cap-item-btn group w-full py-gutter-sm px-2 -mx-2 rounded-sm flex items-center justify-between gap-gutter-md text-left hover:bg-light-surface-container/60 focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+            <span class="cap-item-title font-title text-title-md text-light-on-surface group-hover:text-light-primary group-hover:translate-x-1 transition-all duration-300" data-design-text-token="title-md">Kiểm định NDT &amp; Cảng nước sâu</span>
+            <span class="inline-flex items-center gap-2 shrink-0">
+              <span class="font-mono text-mono-code text-light-primary tabular-nums" data-design-text-token="mono-code">ISO 17025 · 50,000 DWT</span>
+              <span class="material-symbols-outlined text-title-md text-light-primary/60 group-hover:text-light-primary group-hover:translate-x-0.5 transition-all duration-300" aria-hidden="true">arrow_forward</span>
+            </span>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-cap-card" class="lg:hidden relative w-full aspect-[16/9] overflow-hidden bg-light-surface-container border border-light-outline-variant rounded-sm">
+        <img id="mobile-cap-img" src="images/image_1.png" alt="Lò điện hồ quang Danieli Nam Long Steel" class="w-full h-full object-cover steel-img-tone transition-opacity duration-300">
+        <div class="absolute inset-0 bg-marine-slate/5 mix-blend-multiply pointer-events-none"></div>
+        <span id="mobile-cap-badge" class="absolute bottom-2.5 left-2.5 bg-light-surface/90 backdrop-blur-sm px-2.5 py-1 border border-light-outline-variant font-mono text-mono-code text-light-on-surface">DANIELI (Ý) · LÒ ĐIỆN HỒ QUANG EAF</span>
+      </div>
+    </main>
+
+    <!-- Bottom Row -->
+    <footer class="relative z-20 flex flex-wrap items-end justify-between gap-gutter-md px-gutter-xl lg:pl-20 lg:pr-page-margin pb-gutter-xl">
+      <div class="flex flex-col gap-gutter-xs max-w-sm">
+        <span class="font-label text-label-sm uppercase tracking-widest text-light-on-surface" data-design-text-token="label-sm">CÔNG TY CỔ PHẦN NAM LONG STEEL</span>
+        <span class="font-mono text-mono-code text-light-on-surface-variant tabular-nums" data-design-text-token="mono-code">Khu Kinh tế Dung Quất &amp; Cái Mép · 028 3822 9900</span>
+      </div>
+      <div class="lg:hidden flex items-center gap-3">
+        <span class="font-mono text-mono-code text-light-on-surface-variant tabular-nums">04 / 07</span>
+        <a href="../projects/DuAn.html" class="inline-flex items-center gap-1 font-label text-label-sm uppercase tracking-widest text-light-primary hover:text-light-secondary transition-colors">
+          <span>Dự án</span>
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+        </a>
+      </div>
+    </footer>
+
+  </div>
+
+  <dialog id="nav-drawer" data-component-id="drawer-right" data-component-type="drawer" data-component-variant="right" aria-labelledby="drawer-title" class="m-0 ml-auto h-full max-h-none w-full max-w-md bg-light-surface text-light-on-surface border-l border-light-outline-variant p-0 overflow-hidden">
+    <div class="relative h-full flex flex-col justify-between bg-steel-atmosphere">
+      <div class="absolute inset-0 bg-technical-grid opacity-70 pointer-events-none" aria-hidden="true"></div>
+
+      <header class="relative z-10 flex items-center justify-between px-gutter-xl py-gutter-lg border-b border-light-outline-variant bg-light-surface/80 backdrop-blur-sm">
+        <div class="flex items-center gap-3">
+          <svg width="26" height="20" viewBox="0 0 32 24" fill="none" aria-hidden="true" class="text-light-primary shrink-0">
+            <polygon points="0,0 12,0 22,12 12,24 0,24 10,12" fill="currentColor"></polygon>
+            <polygon points="16,0 22,0 32,12 22,24 16,24 26,12" fill="#9E6B43"></polygon>
+          </svg>
+          <div class="flex flex-col">
+            <h2 id="drawer-title" class="font-headline text-title-md uppercase tracking-widest text-light-on-surface leading-none" data-design-text-token="title-md">NAM LONG</h2>
+            <span class="font-mono text-mono-code uppercase tracking-widest text-light-secondary mt-0.5">STEEL · MỤC LỤC</span>
+          </div>
+        </div>
+        <button id="close-nav-drawer" type="button" aria-label="Đóng menu" class="inline-flex items-center justify-center w-10 h-10 border border-light-outline-variant bg-light-surface rounded-sm text-light-on-surface hover:border-light-primary hover:bg-light-primary hover:text-light-on-primary transition-all duration-300">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </header>
+
+      <nav class="relative z-10 flex-1 overflow-y-auto px-gutter-xl py-gutter-md flex flex-col justify-center gap-1">
+        <a href="../home/TrangChu.html" class="drawer-nav-item group flex items-center justify-between gap-3 px-3.5 py-3 rounded-sm border-l-2 border-transparent text-light-on-surface hover:border-light-primary/60 hover:bg-light-surface-container/65 hover:text-light-primary">
+          <div class="flex items-center gap-3.5 min-w-0">
+            <span class="font-mono text-mono-code text-light-on-surface-variant group-hover:text-light-primary tabular-nums w-6 shrink-0 transition-colors">01</span>
+            <span class="font-headline text-headline-md group-hover:translate-x-1 transition-transform duration-300">Trang chủ</span>
+          </div>
+          <span class="material-symbols-outlined text-title-md text-light-primary opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-300 shrink-0" aria-hidden="true">arrow_forward</span>
+        </a>
+        <a href="../about/GioiThieu.html" class="drawer-nav-item group flex items-center justify-between gap-3 px-3.5 py-3 rounded-sm border-l-2 border-transparent text-light-on-surface hover:border-light-primary/60 hover:bg-light-surface-container/65 hover:text-light-primary">
+          <div class="flex items-center gap-3.5 min-w-0">
+            <span class="font-mono text-mono-code text-light-on-surface-variant group-hover:text-light-primary tabular-nums w-6 shrink-0 transition-colors">02</span>
+            <span class="font-headline text-headline-md group-hover:translate-x-1 transition-transform duration-300">Giới thiệu</span>
+          </div>
+          <span class="material-symbols-outlined text-title-md text-light-primary opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-300 shrink-0" aria-hidden="true">arrow_forward</span>
+        </a>
+        <a href="../products/SanPham.html" class="drawer-nav-item group flex items-center justify-between gap-3 px-3.5 py-3 rounded-sm border-l-2 border-transparent text-light-on-surface hover:border-light-primary/60 hover:bg-light-surface-container/65 hover:text-light-primary">
+          <div class="flex items-center gap-3.5 min-w-0">
+            <span class="font-mono text-mono-code text-light-on-surface-variant group-hover:text-light-primary tabular-nums w-6 shrink-0 transition-colors">03</span>
+            <span class="font-headline text-headline-md group-hover:translate-x-1 transition-transform duration-300">Sản phẩm</span>
+          </div>
+          <span class="material-symbols-outlined text-title-md text-light-primary opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-300 shrink-0" aria-hidden="true">arrow_forward</span>
+        </a>
+        <a href="../capabilities/NangLucSanXuat.html" class="drawer-nav-item group flex items-center justify-between gap-3 px-3.5 py-3 rounded-sm border-l-2 border-light-primary bg-light-surface-container/75 text-light-primary">
+          <div class="flex items-center gap-3.5 min-w-0">
+            <span class="font-mono text-mono-code text-light-secondary tabular-nums w-6 shrink-0">04</span>
+            <span class="font-headline text-headline-md group-hover:translate-x-1 transition-transform duration-300">Năng lực sản xuất</span>
+          </div>
+          <span class="material-symbols-outlined text-title-md text-light-primary shrink-0" aria-hidden="true">arrow_forward</span>
+        </a>
+        <a href="../projects/DuAn.html" class="drawer-nav-item group flex items-center justify-between gap-3 px-3.5 py-3 rounded-sm border-l-2 border-transparent text-light-on-surface hover:border-light-primary/60 hover:bg-light-surface-container/65 hover:text-light-primary">
+          <div class="flex items-center gap-3.5 min-w-0">
+            <span class="font-mono text-mono-code text-light-on-surface-variant group-hover:text-light-primary tabular-nums w-6 shrink-0 transition-colors">05</span>
+            <span class="font-headline text-headline-md group-hover:translate-x-1 transition-transform duration-300">Dự án</span>
+          </div>
+          <span class="material-symbols-outlined text-title-md text-light-primary opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-300 shrink-0" aria-hidden="true">arrow_forward</span>
+        </a>
+        <a href="../news-careers/TinTucTuyenDung.html" class="drawer-nav-item group flex items-center justify-between gap-3 px-3.5 py-3 rounded-sm border-l-2 border-transparent text-light-on-surface hover:border-light-primary/60 hover:bg-light-surface-container/65 hover:text-light-primary">
+          <div class="flex items-center gap-3.5 min-w-0">
+            <span class="font-mono text-mono-code text-light-on-surface-variant group-hover:text-light-primary tabular-nums w-6 shrink-0 transition-colors">06</span>
+            <span class="font-headline text-headline-md group-hover:translate-x-1 transition-transform duration-300">Tin tức &amp; Tuyển dụng</span>
+          </div>
+          <span class="material-symbols-outlined text-title-md text-light-primary opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-300 shrink-0" aria-hidden="true">arrow_forward</span>
+        </a>
+        <a href="../contact/LienHe.html" class="drawer-nav-item group flex items-center justify-between gap-3 px-3.5 py-3 rounded-sm border-l-2 border-transparent text-light-on-surface hover:border-light-primary/60 hover:bg-light-surface-container/65 hover:text-light-primary">
+          <div class="flex items-center gap-3.5 min-w-0">
+            <span class="font-mono text-mono-code text-light-on-surface-variant group-hover:text-light-primary tabular-nums w-6 shrink-0 transition-colors">07</span>
+            <span class="font-headline text-headline-md group-hover:translate-x-1 transition-transform duration-300">Liên hệ</span>
+          </div>
+          <span class="material-symbols-outlined text-title-md text-light-primary opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-300 shrink-0" aria-hidden="true">arrow_forward</span>
+        </a>
+      </nav>
+
+      <footer class="relative z-10 px-gutter-xl py-gutter-lg border-t border-light-outline-variant bg-light-surface/75 backdrop-blur-sm flex items-center justify-between gap-4">
+        <div class="flex flex-col gap-0.5">
+          <span class="font-label text-label-sm uppercase tracking-widest text-light-on-surface">NAM LONG STEEL</span>
+          <span class="font-mono text-mono-code text-light-on-surface-variant tabular-nums">028 3822 9900 · lienhe@nklamweb.com</span>
+        </div>
+        <a href="../contact/LienHe.html" class="inline-flex items-center gap-1.5 px-3 py-2 bg-light-primary text-light-on-primary font-label text-label-sm uppercase tracking-widest rounded-sm hover:bg-marine-slate/90 transition-colors shrink-0">
+          <span>Báo giá</span>
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span>
+        </a>
+      </footer>
+    </div>
+  </dialog>
+
+  <script data-stitch-original-script="f0b9427b0783f23a===../../images/cap_danieli_eaf.jpg|||d02d1af457bfdd08===../../images/editorial_cap_mill.jpg|||dab5b3c1d35962f8===../../images/beat_01_smelting.jpg|||7108fc9cedd431b5===../../images/editorial_prod_rebar.jpg|||9090a1fd66a96407===../../images/editorial_home_coils.jpg|||9a684a1d6356d33f===../../images/editorial_about_beams.jpg|||2cb10fbfcd42d2a2===../../images/cap_sms_rolling.jpg|||d71e80394439dee3===../../images/hero_steel_coils.jpg|||8b948392d0cd861b===../../images/macro_steel_coils.jpg|||95cf856c448be49f===../../images/prod_hrc_edge.jpg|||060a4acb7109c0f8===../../images/steel_about_beams.jpg|||e876dd940b867bd9===../../images/macro_steel_joint.jpg|||c1371683c2de82a9===../../images/cap_nof_coating.jpg|||d9ff774d6a3a26cd===../../images/prod_galvanized_sheets.jpg|||030b844e69acc275===../../images/editorial_prod_galvanized.jpg|||4338fccf4fe1f484===../../images/prod_galvanized_spangle.jpg|||f7fbaf80348e1beb===../../images/prod_galvanized_roof.jpg|||602db54ddd6ebf9c===../../images/prod_galvanized_purlin.jpg|||856a35084403e943===../../images/cap_ndt_lab.jpg|||3a70e6dc11cf2e87===../../images/prod_pipe_stacks.jpg|||da4c57ac7d871dff===../../images/prod_pipe_macro.jpg|||9ee4bbfc935042df===../../images/prod_pipe_spiral.jpg|||11fc395933f583d1===../../images/editorial_contact_port.jpg|||681beda5353e73ee===../../images/beat_04_port.jpg">
+    (function () {
+      const d = document.getElementById('nav-drawer');
+      const o = document.getElementById('open-nav-drawer');
+      const c = document.getElementById('close-nav-drawer');
+      function openDrawer() {
+        if (!d) return;
+        d.showModal();
+        requestAnimationFrame(function () {
+          requestAnimationFrame(function () { d.classList.add('is-open'); });
+        });
+      }
+      function closeDrawer() {
+        if (!d) return;
+        d.classList.remove('is-open');
+        setTimeout(function () { if (d.open) d.close(); }, 460);
+      }
+      if (o) o.addEventListener('click', openDrawer);
+      if (c) c.addEventListener('click', closeDrawer);
+      if (d) {
+        d.addEventListener('cancel', function (e) { e.preventDefault(); closeDrawer(); });
+        d.addEventListener('click', function (e) { if (e.target === d) closeDrawer(); });
+      }
+
+      const CAPABILITIES = [
+        {
+          id: 'danieli',
+          heroImg: 'https://lh3.googleusercontent.com/aida/ALJJyrAm3lVu4aa9PdrJHvOqXmkH2xSj-5GAF5unYe7vwbvxCeHJJAImpFKUrkrOkY77CusDqUlVqgjtv5vSOh-yQ09Wkxk5GaoQUVo0Erl9f_6x_96ns4u0UgOH5IaIgjBBxE_ZHcYyxCJJEfVhOzzexElKx1pb93173PmTDE6QrgWzzvO7UflEWYdo2zVY96Hw4rL2AhAuxKMjERURrA2MY85Nrc45-ASlLH5r9hO7in5Vi2WTsbtTIHRNNQ',
+          metricBg: 'https://lh3.googleusercontent.com/aida/ALJJyrD0MbC9iPQmPRHnE2yUrs9pQLKMZ-ubWKLgNlgto0FLxzJotn-tIn_wWRslN8HrBJLUsiA__m76EE9JQxXUKCzv0fdlVDDs5-cq3XwfFmln0ty2gy7dkz4dX83GrpHiPjCpXUoI45xUTTFCBLw3UB7GxTuLn-jHLW7Tzvp_3pUh94qRQFMWAUBMvMvl2TpmzBlAe8kbLqIzQpJbQXnUo_bWJi3Zo7FtCqksxFEq4VjFubG_HH2WKjO0P5F6',
+          t1Img: 'https://lh3.googleusercontent.com/aida/ALJJyrAOZuGnVbP23qhNKkUXvzqeBFkKjKRBLVhTo6GeUgZMplNxkiYiZmz6sRD6HymM1Jne2P2u1M-TujoKH67yNLJPq5iYcQ5j_lSF43ihgXesUJHzIYhhZFqKuIupCRgGKlcBgjW3oazyDi1G5kSlaQB9FhFrWEHZX6rcOm-BhTCA2Ul1et-zIvEcO5QHrt4kMQ6Ti-pXOaSi7LnReyr8vtrx70zGgS1moMU_cNhF49HY_fgb0czDmg97rA',
+          t3Img: 'https://lh3.googleusercontent.com/aida/ALJJyrCy-AxgwBYV3_BQkD1vycZFzwQLNowrtIy88HIGiz8K0zaldgzSFe_DwDK5C5amF1c66_EHFsNx9SUc0XndHcNKrgSHUInRTSnqsutOGK_j3CbnFgfjAI3Xs5_Bg-9fGM_PeIwpa-43nFWLmXqkg1uoejoT2cOTfJaJgFfAq50ck-jaEEHVJGVhYBUsjRjIWcSxjTyeryQqjoQdD5_BVbc-N7uqKVaKTT-yoMC1QqPMHH4lRb_GCv22FgGO9dI',
+          t4Img: 'https://lh3.googleusercontent.com/aida/ALJJyrBegv7xYjFbYU-Ah3VqZtx-32fJvHymtLvX5NyNRfMdHQeOzRpLv4k_PEI1pthXL1QAUWVT8GoNc3dPaugm8hQ8zfPVyjxh_n67FxjzLEuYpoKDeLG-uRcdsa23DwKDKWJ8-35hqGTia1XgOPmB--MWKMB2kglbAgk0-2PXzhl1Iewh8wFqUv0W-TCE0ERkkcdkwXZc2Gqqhxjzo-gCbooeYvHkq0FV3tDNsthm1EgbjM9T7Bf0nUSMaqKVx1Y',
+          t5Img: 'https://lh3.googleusercontent.com/aida/ALJJyrDzqe7b1ILHEzwvjSiJwSEmvE9SXDr2yWfusUnaH7VjzISvOWq-nm_ZljR0BhJWoq7_Ic-16LqCUDSa2b92GQT3xrN-PoFgpZFfJKXE0G-g9n8xb3CkWKcLUeij0hZVuZ2V6f0Xv8qYS8YDaT09G0v4CPrHcZYycNwKawanonF5O8rsja0Lhy3V5KS2mwcd6hk1CgsAtg7D-hxr44kmkIsS7Dxs4IAAsu4dnmzUiDlvtFcYTa2oDjBTq1F9cBWi',
+          vi: {
+            title: 'Lò điện hồ quang Danieli (Ý)',
+            heroBadge: 'DANIELI (Ý) · LÒ ĐIỆN HỒ QUANG EAF',
+            metricEyebrow: 'SẢN LƯỢNG',
+            metricVal: '3.8M MT',
+            metricLbl: 'Phôi & thép cán/năm',
+            t1Tag: 'PHÔI THÉP BOF/EAF',
+            t3Tag: 'THÉP THANH CB500V',
+            t4Tag: 'CUỘN HRC · SS400',
+            t5Tag: 'THÉP HÌNH H · A992'
+          },
+          en: {
+            title: 'Danieli Electric Arc Furnace (Italy)',
+            heroBadge: 'DANIELI (ITALY) · EAF STEELMAKING',
+            metricEyebrow: 'CAPACITY',
+            metricVal: '3.8M MT',
+            metricLbl: 'Billets & rolled steel/yr',
+            t1Tag: 'BOF/EAF BILLETS',
+            t3Tag: 'REBAR CB500V',
+            t4Tag: 'HRC COIL · SS400',
+            t5Tag: 'H-BEAMS · ASTM A992'
+          }
+        },
+        {
+          id: 'sms',
+          heroImg: 'https://lh3.googleusercontent.com/aida/ALJJyrAsO1NjBqg4dL9Ov8VbHSR3A8YM-7VlXKoyMcOSo72IXRHFZrOjpXL_JlPcEXCikPqOHHrPrGjPcsDfSYH8eYpQChqmg7rm1gZp5cJvezmkeJ7HBpVsBfh5M7fNd7Goj-Pv15wkNu0NuxR1EwFkrVn4BRZyNgVA-3soBD8rsnnVI0MZNWduZ7n20oe3BFIKrysQ3gnJK0mz3bJj0Eqc1s871SJQkNYQZN0dhM9RWDUmpmlmtka3cYl9',
+          metricBg: 'https://lh3.googleusercontent.com/aida/ALJJyrAYzQnnsVro-CR85pdgAl4C3aYz_9chJDnvoMx13MpWFAkB0fXQyTBg5HyG1U7wppFz2i4yWPjj7dxDLEjE8OoW0ghCu1HosDPLiDKxHPkK_y2ZgdoJeFCJvpEXyul-9W9NOK3EYuARSPEWh395sjrJqXcRjEuOe_sXXDHOBByY1qPXEuYrty1TD5FGjBhIIGNqdWx3kT6tFduhwWqL6HOSOz0mkNZF8Nt5ym6OpRW7zR3NVh-B7p9XtQ',
+          t1Img: 'https://lh3.googleusercontent.com/aida/ALJJyrD03MsYd86tw-PTIClmcFU8X1vz0EoWC_nrB_bAfZsKwwBwoNCNqojwwbkCcaCOSqgn4JKE8UC7n0qIS491_DcDej0JOI2fyoc6jTq1iIQeubss3hfr_OsVp8LuTDatqnOD6vUTs22wJ65J168Z5afzTMccQucOj-ZWiGpH7urCMaXmNbeJQiDzPgcOLpERdgbk6FmRasBCAhapYHNMIARK2TCMhQ94J21uDW4Yg9oidI5Io6qnUtTyuAE-',
+          t3Img: 'https://lh3.googleusercontent.com/aida/ALJJyrAe0VqcXiqIKAAkIYxXcBtRab82bfr4P7YFsFidmIH1lajObbAH9GsaxhuIFpM7VhcSYDbTQm9Ms4OrRaff0Sre_fEWYgS5QkXLGjORV9g3Cg6gMwTgvLUekfZlerxrRx7IRei6mJ30O_urvqnqPXt3WEXQlLRwSG7cbcdvhiqodL811-E9T40rXwJoFGErP-Q9qDXgYPu4MZWqrv7JqqCfvp4rwG3FAUtXIbUWlrETVDOf2uvKdw',
+          t4Img: 'https://lh3.googleusercontent.com/aida/ALJJyrANAXmbW7PGZFda9eQ4SKMfruODlviWNzu0VG966TXmNFBdRr0g9ISj9q6k0FqTNHozn-wIRUKG2KBV7PICamfAy88iG8K8fDps9GHfqhpZZyhngJWm_kL_reVZ_a3KulgXbV38Ci8KBX9Oz_UJCf-KBGLGG9Cut8utIsDCI06laeJBra78ls8KDtoaSEb0W1limKAV02a1NoeoMBWADeSMhhPJrWPjlP5vFMS3Vj8yPPvanyCfGB-CvOmT',
+          t5Img: 'https://lh3.googleusercontent.com/aida/ALJJyrD2BE6uX_hnYJzmToWLQpjPc-FSNZyAefhGOosuwWDuN61TefkA9NNZuDXszU8OacvQc1dMaSBifsovDmvezCm6zaTF9gurcZ2cuv40P87zsv12gTfMTn1olEPuwxEKihjJiXCSRjhtHd359ajR9zgPWZ4_cQFCfL-JNA9wuuC9249qL5zYOqvfnCNIn8L4ypec2krxNXGs85e4uVab573OthH0STT6idHKACnIrlK1RieBaK12MzQHQ7nk',
+          vi: {
+            title: 'Dây chuyền cán nóng SMS (Đức)',
+            heroBadge: 'SMS GROUP (ĐỨC) · CÁN LIÊN TỤC 6 GIÁ',
+            metricEyebrow: 'ĐỘ CHÍNH XÁC',
+            metricVal: '±0.05 mm',
+            metricLbl: 'Dung sai độ dày laser',
+            t1Tag: 'BỀ MẶT CÁN NÓNG',
+            t3Tag: 'MÉP CUỘN CHÍNH XÁC',
+            t4Tag: 'TIẾT DIỆN CHỊU LỰC',
+            t5Tag: 'LIÊN KẾT KẾT CẤU'
+          },
+          en: {
+            title: 'SMS 6-Stand Hot Rolling Mill (Germany)',
+            heroBadge: 'SMS GROUP (GERMANY) · 6-STAND MILL',
+            metricEyebrow: 'PRECISION',
+            metricVal: '±0.05 mm',
+            metricLbl: 'Laser gauge tolerance',
+            t1Tag: 'HOT ROLLED SURFACE',
+            t3Tag: 'PRECISION COIL EDGE',
+            t4Tag: 'HEAVY FLANGE BEAM',
+            t5Tag: 'STRUCTURAL JOINT'
+          }
+        },
+        {
+          id: 'nof',
+          heroImg: 'https://lh3.googleusercontent.com/aida/ALJJyrCNNzEEh9gjkkNngKwy6Ty4dggjSxvqta0CObNYQOjlJx7uITXA3T0nvzUGY0eUrl1z_9uPv9-MfpS1aOe6oi0eeyvEoWdRhKD58OOz6yj0wze9jh77Fms001hNO9RjMBlU6KqzfgGPK1qOuDQ3I9UqU-g_LLvRc-DuqMmpibFEWeYhDdU4_TL6q-QIzOh6z49zMGeSf4sO7Pdlt1Yxca_xEy5JYnvwWVbmBVag-VzjGXjyIEvHt_UEEA',
+          metricBg: 'https://lh3.googleusercontent.com/aida/ALJJyrCGS8odspGe5J7svmMuF3YnxKdZmZR3v-6YOriwWA5Qk5b8JMSOFfPWybi6ieyskEvvwnm30YpJmj7zA1h3YP9Wg6hjY6pUrP33WefsfTQUabYKpB0NNQey_scZWTZ7sreza4crH_wnW7PGTIReIMETqIE4-DLUnqiQbeFYmdYQVeYQWAPZw_4tTR2b_6VSlDphKKCWuvDbIpa1AaMeRrarQA5pTOP_fZqOi2mxCz0uAaCzZdFH08Xw4TtFWG2OB10',
+          t1Img: 'https://lh3.googleusercontent.com/aida/ALJJyrCx3FUizWCsgxj0VI54hvc30932ynImqQxX365z4PxtVG9kDFp_8vcYXI9gi_ZBVC2I9XhgBIUYjTbRZMwVsqu8e4QUixAB01zuF9X1m2_W8_8ves8virWYoAEq6rrDJ7p6Lhc5jcGO1X8bG5FmnsHTKYLosa6hhZU5ceV1h_ToKRagw93k_ZFBWND-JWnUEPCVc9j7PQt2r-D-T4ulaMG2aY_FMbB6GLjic6mYAAQHLrJyZR8JN1nv8ofBfwFeq3wYHh8',
+          t3Img: 'https://lh3.googleusercontent.com/aida/ALJJyrABq42KxSH8blDMtw_QWqXnUFMjOz4OPZJz-oJjIEnb0QYWsfS_BWerrVeYxZS6ESr-jDMqBQkGf4xxt9awwzAtzAI1YmzKk_yl4DYB6fes9almj9JV5rVyrqmz_FKCjMobRbodrjpiCmrw256CFhZPBl8p_FKrt0OZTh_ro2GmlO0tbAHuKcVYdA-CFqGg4DnKggEnTwP9gCfg1UC4qa70oNTFMTtgHHcJlHfHm3cUhV5oJZ_RVH4wqPUjfnI6YpqI',
+          t4Img: 'https://lh3.googleusercontent.com/aida/ALJJyrDTf69RH3VDCsyVNMNC32NEvR_WnR_bq_gDnj8i2Rhe9l5omm-8gVuaGWh_aJRVjkBmjHihovmYCWfAtfjF0CHvpgtCU2gS-R47F8Aq7jVc9J81r2n2hW_sytzDBdrMj4kXI45VsM2ixTxdDMQSQVSRX-F-JRCyShaKxDzaCFVfue1kXIP4-BFWedqrjZZwsbjQDpexL6izayjMSPq8wTup59WjZhnmMxvGcIwDgRlRdqBUrL0Ly0I81TsxL2Be',
+          t5Img: 'https://lh3.googleusercontent.com/aida/ALJJyrBTRxcEuY7kdgQ4W3uCFitXCGdBjuz01o22f6hi2cSsjBZ-so9Nhfr0UTXJZ9mB2BDAxsMwd2w0q87_SMPebV-1VMMagkjIleMv5F8WuBBLwrB9LGuiOwp_2XHr4J-a_wZ1WTPw-7d8bl-Nv63hJAp4LZ8Ya1REJYTUaaZvp4AzM8oO-l9ODQnMyMSvWMyLAN29hZEsLL_0eGvnoHHXPKFfsYv1Mpr_Jo-vz2j9cYAWWmNjY-2TPC_uYpW2jlvildg',
+          vi: {
+            title: 'Dây chuyền mạ nhúng nóng NOF (Nhật)',
+            heroBadge: 'NOF (NHẬT BẢN) · MẠ NHÚNG NÓNG',
+            metricEyebrow: 'CÔNG SUẤT MẠ',
+            metricVal: '1.1M MT',
+            metricLbl: 'Tôn mạ Z275 & AZ150/năm',
+            t1Tag: 'TÔN MẠ KẼM Z275',
+            t3Tag: 'BÔNG KẼM ĐỒNG NHẤT',
+            t4Tag: 'TÔN LỢP SEAMLOCK',
+            t5Tag: 'XÀ GỒ CHỮ Z / C'
+          },
+          en: {
+            title: 'NOF Continuous Galvanizing Line (Japan)',
+            heroBadge: 'NOF (JAPAN) · HOT-DIP COATING',
+            metricEyebrow: 'COATING LINE',
+            metricVal: '1.1M MT',
+            metricLbl: 'Z275 & AZ150 output/yr',
+            t1Tag: 'Z275 GALVANIZED',
+            t3Tag: 'UNIFORM SPANGLE',
+            t4Tag: 'STANDING SEAM ROOF',
+            t5Tag: 'Z / C PURLIN PROFILES'
+          }
+        },
+        {
+          id: 'ndt',
+          heroImg: 'https://lh3.googleusercontent.com/aida/ALJJyrC-poQlW3KhR5U8TTZr9COBkBoI-0sGLBD1cMihgtDv8S11vG9b3injCQeUq7XLyut90C2YiynVNPwptaKSw-9YCH5x4quEsMLlhp-QYAxu5hNzJjc-JdRZpGO8uUZHgDNxD21eTKXx33db7GRxfJswcS58YOqwBRpZVIR2fJyhV9aEi4_o9OP10YUlW9DFftHjeeEm-3QR0aY-Am9_o28sMqlQ5rN6ME_98mSGpcbk8uGWzg',
+          metricBg: 'https://lh3.googleusercontent.com/aida/ALJJyrB8CSm-2VO6xKPpAQBrbKkRIXYmBBpQfLL57HnAFzb3K5mn2ArE9DG1YQmSssChtGgTkcsOYtEIhlDkxHerPBbzeOYaa800TkxlPo2tHMq9mdAM0uC7BorvbNvsijNSjpQlNXFXuobMgApoJNpwfWgRj93aWCOYlhl19_xSeStmyvAQXNmx3nVxTwwAbmUrOQq1YiL49KJneTUs9BBwp7xn0v-cmAaYc5Xrx6DcGTjxIrND0fnibunBDAc',
+          t1Img: 'https://lh3.googleusercontent.com/aida/ALJJyrB5psci6EUKuK5NPEN4NTIdutP1oadOpiw1a2Kh3qmqvzgywn1HKqgNeIizxX-6mrQoplKlTGnUmtYQWSAG1UiMWZ3hcXKcXM1l0-qbd9NvUrQPwCnWa7dgvyboTnVSDgK3Fg26yMocU9ckbfHuceBK3T3Z4mvPZFYYKp57zbQcVMeeetUk22c11Qt65YJnv7UaQkHuXZYMarNnkig6fpgABhEDIuZ4suEETEf6oLT62jzUUl6GO6FGLg',
+          t3Img: 'https://lh3.googleusercontent.com/aida/ALJJyrCf7bYjJcQFl1DPMw77Ie3S-hCjvD_Jg0IkNcNzGaVVlFPVXiZDds-TjfelnrwxmITQh8tV0zixEwRfXR-JbgMWo-zXQoxpuO9C5mta_DXReUuYiAhNefjhkm7iflpAiSGRgU4MGkz9YwVOsvuH1JGptXyPtH7SLVldCgJ2Zt0QTdaslbXc61z7jUD0frT9zJGbdo0NjVhugiptHcHI17ngcpwJj18PrXKtolUO3vG991PAWDY1eRHu1A',
+          t4Img: 'https://lh3.googleusercontent.com/aida/ALJJyrBdVJrtFHxZfQGaUatuUfxFh9yKg-rZX_kdNhaEV3aNwSXPJZyibAuLJQ_vOcKWzF5LVxRXXXrJBNtO1bNorS2HfNVB9pVdI4VjEeZoEgudXSLf2YGPDOWIn1SLeALif3Io--Dt3wCJjlhYauGgOIsRcFT8WHPl76v2Oi36vLYO3m1Z8oB3EtKfRf_npx449YjDzC2h7924ouk8oWf6EdZZdm60Tg8X5YFrqBhd1eriDtdKzIRo-78iD7vmRhKixBs',
+          t5Img: 'https://lh3.googleusercontent.com/aida/ALJJyrCNRS_mXnVmDVmJmlY6HM4PtoDc2-Ng1sr7U4as2Nq-Kn7xzlCViFRZklzr5zVv19vqIieqglrmJRY4Fa1aWSysbW9PXBKXngi_gJmoClqZ1vcxUFJR4m3FiH2pg1pQiYYtIaCPphFVMYXZmNX0cjPtjOyIlxh190yfdMAk684caI0sGrvEr-8-w9ruF-4gdfwF6hDcvUU4ZNDPgJvFv0_fkcTBKqTErEhfg1LhoZ3yqBN4sBmn',
+          vi: {
+            title: 'Kiểm định NDT & Cảng nước sâu',
+            heroBadge: 'ISO 17025 · CẢNG NƯỚC SÂU 50,000 DWT',
+            metricEyebrow: 'KIỂM ĐỊNH',
+            metricVal: '100% NDT',
+            metricLbl: 'Siêu âm mối hàn & quang phổ',
+            t1Tag: 'ĐẦU VÁT CHUẨN API',
+            t3Tag: 'ỐNG HÀN XOẮN SAW',
+            t4Tag: 'CẦU CẢNG XUẤT KHẨU',
+            t5Tag: 'TÀU 50,000 DWT'
+          },
+          en: {
+            title: 'NDT Lab & Deep-Water Port',
+            heroBadge: 'ISO 17025 · 50,000 DWT DEEP PORT',
+            metricEyebrow: 'INSPECTION',
+            metricVal: '100% NDT',
+            metricLbl: 'Ultrasonic & spectrometer',
+            t1Tag: 'API BEVELED ENDS',
+            t3Tag: 'SPIRAL SAW PIPES',
+            t4Tag: 'EXPORT BERTH',
+            t5Tag: '50,000 DWT VESSELS'
+          }
+        }
+      ];
+
+      let currentLang = 'vi';
+      let activeCapId = 'danieli';
+
+      const bentoGrid = document.getElementById('cap-bento-grid');
+      const buttons = document.querySelectorAll('.cap-item-btn');
+
+      function renderBento(capId, animate) {
+        const cap = CAPABILITIES.find(function (item) { return item.id === capId; });
+        if (!cap || !bentoGrid) return;
+
+        function applyData() {
+          const copy = cap[currentLang];
+          document.getElementById('bento-hero-img').src = cap.heroImg;
+          document.getElementById('bento-hero-img').alt = copy.title;
+          document.getElementById('bento-hero-badge').textContent = copy.heroBadge;
+          document.getElementById('bento-metric-bg').src = cap.metricBg;
+          document.getElementById('bento-metric-eyebrow').textContent = copy.metricEyebrow;
+          document.getElementById('bento-metric-val').textContent = copy.metricVal;
+          document.getElementById('bento-metric-lbl').textContent = copy.metricLbl;
+          document.getElementById('bento-t1-img').src = cap.t1Img;
+          document.getElementById('bento-t1-tag').textContent = copy.t1Tag;
+          document.getElementById('bento-t3-img').src = cap.t3Img;
+          document.getElementById('bento-t3-tag').textContent = copy.t3Tag;
+          document.getElementById('bento-t4-img').src = cap.t4Img;
+          document.getElementById('bento-t4-tag').textContent = copy.t4Tag;
+          document.getElementById('bento-t5-img').src = cap.t5Img;
+          document.getElementById('bento-t5-tag').textContent = copy.t5Tag;
+
+          const mobCapImg = document.getElementById('mobile-cap-img');
+          const mobCapBadge = document.getElementById('mobile-cap-badge');
+          if (mobCapImg) {
+            mobCapImg.src = cap.heroImg;
+            mobCapImg.alt = copy.title;
+          }
+          if (mobCapBadge) mobCapBadge.textContent = copy.heroBadge;
+        }
+
+        if (animate) {
+          bentoGrid.classList.add('is-switching');
+          setTimeout(function () {
+            applyData();
+            bentoGrid.classList.remove('is-switching');
+          }, 200);
+        } else {
+          applyData();
+        }
+      }
+
+      function selectCap(capId) {
+        if (capId === activeCapId) return;
+        activeCapId = capId;
+        buttons.forEach(function (btn) {
+          const isMatch = btn.getAttribute('data-cap-id') === capId;
+          const titleEl = btn.querySelector('.cap-item-title');
+          if (isMatch) {
+            btn.classList.add('is-active');
+            if (titleEl) {
+              titleEl.classList.add('text-light-primary');
+              titleEl.classList.remove('text-light-on-surface');
+            }
+          } else {
+            btn.classList.remove('is-active');
+            if (titleEl) {
+              titleEl.classList.remove('text-light-primary');
+              titleEl.classList.add('text-light-on-surface');
+            }
+          }
+        });
+        renderBento(capId, true);
+      }
+
+      buttons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          selectCap(btn.getAttribute('data-cap-id'));
+        });
+      });
+
+      const UI_COPY = {
+        vi: {
+          eyebrow: 'NĂNG LỰC · CÔNG NGHỆ & DÂY CHUYỀN',
+          headline: 'Dây chuyền liên hợp vượt chuẩn thị trường.',
+          lead: 'Tổ hợp thiết bị đồng bộ từ Ý, Đức và Nhật Bản cho phép kiểm soát dung sai ±0.05 mm và xuất khẩu trực tiếp qua cảng nước sâu.',
+          ctaCue: 'Xem công trình tiêu biểu · Cuộn để khám phá'
+        },
+        en: {
+          eyebrow: 'CAPABILITIES · TECH & FACILITIES',
+          headline: 'Integrated mills exceeding market tolerances.',
+          lead: 'Synchronized Italian, German, and Japanese lines deliver ±0.05 mm rolling precision with direct export via our deep-water port.',
+          ctaCue: 'Explore landmark projects · Scroll to continue'
+        }
+      };
+
+      const btnVi = document.getElementById('lang-vi');
+      const btnEn = document.getElementById('lang-en');
+
+      function setLang(lang) {
+        currentLang = lang;
+        document.documentElement.lang = lang;
+        const u = UI_COPY[lang];
+        document.getElementById('cap-eyebrow').textContent = u.eyebrow;
+        document.getElementById('cap-headline').textContent = u.headline;
+        document.getElementById('cap-lead').textContent = u.lead;
+
+        buttons.forEach(function (btn) {
+          const id = btn.getAttribute('data-cap-id');
+          const cap = CAPABILITIES.find(function (item) { return item.id === id; });
+          const titleEl = btn.querySelector('.cap-item-title');
+          if (cap && titleEl) titleEl.textContent = cap[lang].title;
+        });
+
+        renderBento(activeCapId, false);
+
+        if (btnVi && btnEn) {
+          if (lang === 'vi') {
+            btnVi.classList.add('text-light-primary', 'bg-light-surface-container');
+            btnVi.classList.remove('text-light-on-surface-variant');
+            btnEn.classList.remove('text-light-primary', 'bg-light-surface-container');
+            btnEn.classList.add('text-light-on-surface-variant');
+          } else {
+            btnEn.classList.add('text-light-primary', 'bg-light-surface-container');
+            btnEn.classList.remove('text-light-on-surface-variant');
+            btnVi.classList.remove('text-light-primary', 'bg-light-surface-container');
+            btnVi.classList.add('text-light-on-surface-variant');
+          }
+        }
+      }
+
+      if (btnVi) btnVi.addEventListener('click', function () { setLang('vi'); });
+      if (btnEn) btnEn.addEventListener('click', function () { setLang('en'); });
+    })();
+  </script>
+
+
+</body></html>

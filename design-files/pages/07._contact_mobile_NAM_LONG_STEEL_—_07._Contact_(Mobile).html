@@ -1,0 +1,417 @@
+<!DOCTYPE html><html lang="vi" class="h-full overflow-hidden"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NAM LONG STEEL — 07. Contact (Mobile)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'architectural-white': '#F7F8F9',
+        'steel-mist': '#E9EEF2',
+        'forge-charcoal': '#11151A',
+        'marine-slate': '#0B4F6C',
+        'brushed-steel': '#CBD4DC',
+        'mill-scale': '#9E6B43',
+        'light-primary': '#0B4F6C',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E3F3FF',
+        'light-on-primary-container': '#00344A',
+        'light-secondary': '#82542E',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEDE3',
+        'light-on-secondary-container': '#4C2704',
+        'light-surface': '#F7F8F9',
+        'light-surface-container-low': '#EFF3F6',
+        'light-surface-container': '#E9EEF2',
+        'light-surface-container-high': '#E0E6EC',
+        'light-on-surface': '#11151A',
+        'light-on-surface-variant': '#41484D',
+        'light-outline': '#71787E',
+        'light-outline-variant': '#CBD4DC',
+        'dark-primary': '#97CDEF',
+        'dark-on-primary': '#00344A',
+        'dark-primary-container': '#0B4F6C',
+        'dark-on-primary-container': '#E3F3FF',
+        'dark-secondary': '#F8BA8B',
+        'dark-on-secondary': '#4C2704',
+        'dark-secondary-container': '#6A3F1B',
+        'dark-on-secondary-container': '#FFDCC4',
+        'dark-surface': '#11151A',
+        'dark-surface-container-low': '#181C21',
+        'dark-surface-container': '#1C2127',
+        'dark-surface-container-high': '#262B33',
+        'dark-on-surface': '#F7F8F9',
+        'dark-on-surface-variant': '#CBD4DC',
+        'dark-outline': '#8A9298',
+        'dark-outline-variant': '#2E3640',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '2px',
+        'md': '4px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'gutter-2xl': '48px',
+        'section-sm': '64px',
+        'section-lg': '112px',
+        'page-margin': '48px',
+      },
+      fontFamily: {
+        'display': ['"Alata"', 'sans-serif'],
+        'headline': ['"Alata"', 'sans-serif'],
+        'title': ['"Roboto"', 'sans-serif'],
+        'body': ['"Roboto"', 'sans-serif'],
+        'label': ['"Roboto"', 'sans-serif'],
+        'mono': ['"Roboto"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['64px', { lineHeight: '68px', letterSpacing: '-1.5px', fontWeight: '400' }],
+        'display-xl-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-1.0px', fontWeight: '400' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '400' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.6px', fontWeight: '400' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.3px', fontWeight: '400' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '400' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '1.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '1.4px', fontWeight: '600' }],
+        'mono-metric': ['28px', { lineHeight: '32px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'mono-code': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'chevron-reveal': '500ms',
+        'drawer-enter': '280ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'chevron-reveal': '0ms',
+        'drawer-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'chevron-reveal': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'drawer-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <script>
+    if (window.tailwind && window.tailwind.config && window.tailwind.config.theme && window.tailwind.config.theme.extend) {
+      window.tailwind.config.theme.extend.fontFamily = {
+        display: ['"Alata"', 'sans-serif'],
+        headline: ['"Alata"', 'sans-serif'],
+        title: ['"Roboto"', 'sans-serif'],
+        body: ['"Roboto"', 'sans-serif'],
+        label: ['"Roboto"', 'sans-serif'],
+        mono: ['"Roboto"', 'sans-serif'],
+      };
+    }
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Alata&amp;family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    .bg-technical-grid {
+      background-image:
+        linear-gradient(to right, rgba(11, 79, 108, 0.045) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(11, 79, 108, 0.045) 1px, transparent 1px),
+        linear-gradient(to right, rgba(11, 79, 108, 0.02) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(11, 79, 108, 0.02) 1px, transparent 1px);
+      background-size: 96px 96px, 96px 96px, 24px 24px, 24px 24px;
+      background-position: -1px -1px;
+    }
+    .bg-steel-atmosphere {
+      background:
+        radial-gradient(circle at 82% 28%, rgba(11, 79, 108, 0.065) 0%, rgba(233, 238, 242, 0.45) 42%, transparent 74%),
+        linear-gradient(135deg, #F7F8F9 0%, #F1F4F7 55%, #E9EEF2 100%);
+    }
+    dialog#nav-drawer {
+      margin: 0 0 0 auto;
+      transform: translateX(100%);
+      opacity: 0;
+      box-shadow: -24px 0 64px rgba(17, 21, 26, 0.14);
+      transition: transform 0.52s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.42s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    dialog#nav-drawer.is-open { transform: translateX(0); opacity: 1; }
+    dialog#nav-drawer::backdrop { background: rgba(17, 21, 26, 0); backdrop-filter: blur(0px); transition: background-color 0.46s ease, backdrop-filter 0.46s ease; }
+    dialog#nav-drawer.is-open::backdrop { background: rgba(17, 21, 26, 0.46); backdrop-filter: blur(5px); }
+    .custom-select-trigger[aria-expanded="true"] { border-color: #0B4F6C; box-shadow: 0 0 0 2px rgba(11, 79, 108, 0.12); }
+    .custom-select-chevron { transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1); }
+    .custom-select-trigger[aria-expanded="true"] .custom-select-chevron { transform: rotate(180deg); }
+    .custom-select-menu {
+      opacity: 0;
+      transform: translateY(-6px) scale(0.98);
+      transform-origin: top center;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.26s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .custom-select-menu.is-open { opacity: 1; transform: translateY(0) scale(1); pointer-events: auto; }
+  </style>
+</head>
+<body class="flex flex-col h-full overflow-hidden bg-light-surface text-light-on-surface font-body antialiased selection:bg-marine-slate selection:text-light-on-primary">
+
+  <header class="relative shrink-0 z-40 flex items-center justify-between px-5 py-3 bg-light-surface border-b border-light-outline-variant/60">
+    <a href="../mobile-home/TrangChuMobile.html" class="inline-flex items-center gap-gutter-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+      <svg width="30" height="22" viewBox="0 0 32 24" fill="none" aria-hidden="true" class="text-light-primary shrink-0">
+        <polygon points="0,0 12,0 22,12 12,24 0,24 10,12" fill="currentColor"></polygon>
+        <polygon points="16,0 22,0 32,12 22,24 16,24 26,12" fill="#9E6B43"></polygon>
+      </svg>
+      <div class="flex flex-col">
+        <span class="font-headline text-title-md tracking-widest uppercase text-light-on-surface leading-none" data-design-text-token="title-md">NAM LONG</span>
+        <span class="font-mono text-mono-code uppercase text-light-on-surface-variant mt-0.5" data-design-text-token="mono-code">STEEL</span>
+      </div>
+    </a>
+    <div class="flex items-center gap-gutter-sm">
+      <div role="group" aria-label="Chọn ngôn ngữ" class="inline-flex items-center h-10 border border-light-outline-variant rounded-sm bg-light-surface font-label text-label-sm tracking-widest">
+        <button id="lang-vi" type="button" class="px-3 h-full text-light-primary bg-light-surface-container transition-colors">VI</button>
+        <span class="w-px h-4 bg-light-outline-variant" aria-hidden="true"></span>
+        <button id="lang-en" type="button" class="px-3 h-full text-light-on-surface-variant hover:text-light-primary transition-colors">EN</button>
+      </div>
+      <button id="open-nav-drawer" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Mở danh mục điều hướng" class="inline-flex items-center justify-center w-10 h-10 border border-light-outline-variant bg-light-surface text-light-on-surface rounded-sm hover:border-light-primary hover:text-light-primary transition-colors">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+      </button>
+    </div>
+  </header>
+
+  <div class="relative flex-1 min-h-0 w-full overflow-hidden bg-steel-atmosphere flex flex-col justify-between">
+    <div class="absolute inset-0 pointer-events-none z-0 overflow-hidden" aria-hidden="true">
+      <div class="absolute inset-0 bg-technical-grid" style="-webkit-mask-image: radial-gradient(ellipse 85% 80% at 50% 45%, #000 35%, transparent 100%); mask-image: radial-gradient(ellipse 85% 80% at 50% 45%, #000 35%, transparent 100%);"></div>
+    </div>
+
+    <main class="relative z-10 flex-1 min-h-0 flex flex-col justify-center px-5 py-3 gap-2.5 overflow-y-auto">
+      <div class="inline-flex items-center gap-3 self-start">
+        <span class="w-6 h-0.5 bg-mill-scale" aria-hidden="true"></span>
+        <span id="contact-eyebrow" class="font-label text-label-sm uppercase tracking-widest text-light-secondary">LIÊN HỆ · 07 / 07</span>
+      </div>
+
+      <h1 id="contact-headline" class="font-headline text-headline-lg-mobile text-light-on-surface text-balance">Kết nối trực tiếp bộ phận kinh doanh &amp; kỹ thuật.</h1>
+
+      <form id="contact-rfq-form" class="flex flex-col gap-3 bg-light-surface border border-light-outline-variant border-t-2 border-t-light-primary p-3 rounded-sm">
+        <div class="flex items-center justify-between border-b border-light-outline-variant/70">
+          <div role="tablist" aria-label="Chọn loại biểu mẫu" class="flex items-center gap-5 -mb-px">
+            <button id="tab-btn-rfq" type="button" role="tab" aria-selected="true" class="pb-1.5 border-b-2 border-light-primary font-label text-label-sm uppercase tracking-widest text-light-primary">Báo giá</button>
+            <button id="tab-btn-contact" type="button" role="tab" aria-selected="false" class="pb-1.5 border-b-2 border-transparent font-label text-label-sm uppercase tracking-widest text-light-on-surface-variant">Liên hệ</button>
+          </div>
+          <span id="form-panel-sla" class="pb-1.5 font-mono text-mono-code text-light-secondary tabular-nums">PHẢN HỒI ≤ 24H</span>
+        </div>
+
+        <div id="panel-rfq" role="tabpanel" class="flex flex-col gap-3">
+          <div class="flex flex-col gap-1">
+            <label for="rfq-company" id="lbl-company" class="font-label text-[10px] leading-none uppercase tracking-wider text-light-on-surface-variant">Doanh nghiệp</label>
+            <input id="rfq-company" type="text" required placeholder="Công ty CP..." class="w-full px-2.5 py-1.5 bg-light-surface border border-light-outline-variant/85 rounded-sm font-body text-body-md text-light-on-surface">
+          </div>
+          <div class="flex flex-col gap-1">
+            <label for="rfq-email" id="lbl-email" class="font-label text-[10px] leading-none uppercase tracking-wider text-light-on-surface-variant">Email liên hệ</label>
+            <input id="rfq-email" type="email" required placeholder="lienhe@nklamweb.com" class="w-full px-2.5 py-1.5 bg-light-surface border border-light-outline-variant/85 rounded-sm font-body text-body-md text-light-on-surface">
+          </div>
+          <div class="flex flex-col gap-1">
+            <label for="rfq-category-btn" id="lbl-category" class="font-label text-[10px] leading-none uppercase tracking-wider text-light-on-surface-variant">Chủng loại thép</label>
+            <div id="rfq-category-wrap" class="relative">
+              <select id="rfq-category" class="sr-only" tabindex="-1" aria-hidden="true">
+                <option value="0">Thép hình H / I / U / V</option>
+                <option value="1">Thép cuộn cán nóng (HRC)</option>
+                <option value="2">Thép thanh vằn xây dựng</option>
+                <option value="3">Tôn mạ &amp; Ống thép hàn</option>
+                <option value="4">Sản phẩm thép khác</option>
+              </select>
+              <button id="rfq-category-btn" type="button" role="combobox" aria-haspopup="listbox" aria-expanded="false" aria-controls="rfq-category-menu" aria-labelledby="lbl-category rfq-category-val" class="custom-select-trigger w-full px-2.5 py-1.5 bg-light-surface border border-light-outline-variant/85 rounded-sm font-body text-body-md text-light-on-surface flex items-center justify-between gap-2 text-left transition-colors hover:border-light-primary/60 focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                <span id="rfq-category-val" class="truncate">Thép hình H / I / U / V</span>
+                <span class="custom-select-chevron material-symbols-outlined text-title-md text-light-primary shrink-0" aria-hidden="true">expand_more</span>
+              </button>
+              <ul id="rfq-category-menu" role="listbox" aria-labelledby="lbl-category" class="custom-select-menu absolute left-0 right-0 top-full mt-1 z-30 bg-light-surface border border-light-primary/40 rounded-sm shadow-[0_12px_28px_rgba(17,21,26,0.14)] divide-y divide-light-outline-variant/50 overflow-hidden">
+                <li role="option" data-idx="0" aria-selected="true" class="custom-select-opt cursor-pointer px-2.5 py-2 flex items-center justify-between gap-2 font-body text-body-md bg-light-surface-container/85 text-light-primary font-medium border-l-2 border-light-primary transition-colors">
+                  <span class="opt-text truncate">Thép hình H / I / U / V</span>
+                  <span class="opt-check material-symbols-outlined text-title-md text-light-primary shrink-0" aria-hidden="true">check</span>
+                </li>
+                <li role="option" data-idx="1" aria-selected="false" class="custom-select-opt cursor-pointer px-2.5 py-2 flex items-center justify-between gap-2 font-body text-body-md text-light-on-surface border-l-2 border-transparent hover:bg-light-surface-container/50 transition-colors">
+                  <span class="opt-text truncate">Thép cuộn cán nóng (HRC)</span>
+                  <span class="opt-check material-symbols-outlined text-title-md text-light-primary shrink-0 opacity-0" aria-hidden="true">check</span>
+                </li>
+                <li role="option" data-idx="2" aria-selected="false" class="custom-select-opt cursor-pointer px-2.5 py-2 flex items-center justify-between gap-2 font-body text-body-md text-light-on-surface border-l-2 border-transparent hover:bg-light-surface-container/50 transition-colors">
+                  <span class="opt-text truncate">Thép thanh vằn xây dựng</span>
+                  <span class="opt-check material-symbols-outlined text-title-md text-light-primary shrink-0 opacity-0" aria-hidden="true">check</span>
+                </li>
+                <li role="option" data-idx="3" aria-selected="false" class="custom-select-opt cursor-pointer px-2.5 py-2 flex items-center justify-between gap-2 font-body text-body-md text-light-on-surface border-l-2 border-transparent hover:bg-light-surface-container/50 transition-colors">
+                  <span class="opt-text truncate">Tôn mạ &amp; Ống thép hàn</span>
+                  <span class="opt-check material-symbols-outlined text-title-md text-light-primary shrink-0 opacity-0" aria-hidden="true">check</span>
+                </li>
+                <li role="option" data-idx="4" aria-selected="false" class="custom-select-opt cursor-pointer px-2.5 py-2 flex items-center justify-between gap-2 font-body text-body-md text-light-on-surface border-l-2 border-transparent hover:bg-light-surface-container/50 transition-colors">
+                  <span class="opt-text truncate">Sản phẩm thép khác</span>
+                  <span class="opt-check material-symbols-outlined text-title-md text-light-primary shrink-0 opacity-0" aria-hidden="true">check</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="flex flex-col gap-1">
+            <label for="rfq-volume" id="lbl-volume" class="font-label text-[10px] leading-none uppercase tracking-wider text-light-on-surface-variant">Khối lượng (Tấn)</label>
+            <input id="rfq-volume" type="text" placeholder="500 MT" class="w-full px-2.5 py-1.5 bg-light-surface border border-light-outline-variant/85 rounded-sm font-mono text-body-md text-light-on-surface">
+          </div>
+        </div>
+
+        <div id="panel-contact" role="tabpanel" hidden class="flex flex-col gap-3">
+          <div class="flex flex-col gap-1">
+            <label for="ct-name" id="lbl-ct-name" class="font-label text-[10px] leading-none uppercase tracking-wider text-light-on-surface-variant">Họ tên</label>
+            <input id="ct-name" type="text" placeholder="Nguyễn Văn A..." class="w-full px-2.5 py-1.5 bg-light-surface border border-light-outline-variant/85 rounded-sm font-body text-body-md text-light-on-surface">
+          </div>
+          <div class="flex flex-col gap-1">
+            <label for="ct-email" id="lbl-ct-email" class="font-label text-[10px] leading-none uppercase tracking-wider text-light-on-surface-variant">Email liên hệ</label>
+            <input id="ct-email" type="email" placeholder="lienhe@nklamweb.com" class="w-full px-2.5 py-1.5 bg-light-surface border border-light-outline-variant/85 rounded-sm font-body text-body-md text-light-on-surface">
+          </div>
+          <div class="flex flex-col gap-1">
+            <label for="ct-message" id="lbl-ct-message" class="font-label text-[10px] leading-none uppercase tracking-wider text-light-on-surface-variant">Nội dung</label>
+            <textarea id="ct-message" rows="2" placeholder="Nhập nội dung cần trao đổi..." class="w-full px-2.5 py-1.5 bg-light-surface border border-light-outline-variant/85 rounded-sm font-body text-body-md text-light-on-surface resize-none"></textarea>
+          </div>
+        </div>
+
+        <div id="rfq-sent-msg" hidden class="p-2 bg-light-primary-container text-light-on-primary-container border border-light-primary font-body text-label-sm">
+          Đã tiếp nhận yêu cầu. Bộ phận thương mại sẽ phản hồi trong 24 giờ.
+        </div>
+
+        <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2 bg-light-primary text-light-on-primary font-label text-label-sm uppercase tracking-widest rounded-sm">
+          <span id="btn-submit-label">GỬI YÊU CẦU BÁO GIÁ</span>
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+        </button>
+      </form>
+
+      <div class="flex flex-col gap-1.5 border-t border-light-outline-variant pt-2">
+        <div class="flex flex-col gap-0.5"><span id="addr-office-title" class="font-mono text-[10px] leading-tight tracking-wider text-light-primary">VĂN PHÒNG TP.HCM</span><span id="addr-office-text" class="font-body text-[10px] leading-snug text-light-on-surface-variant">Tòa nhà Nam Long Steel, Quận 1, TP. Hồ Chí Minh</span></div>
+        <div class="flex flex-col gap-0.5"><span id="addr-plant-title" class="font-mono text-[10px] leading-tight tracking-wider text-light-primary">NHÀ MÁY LIÊN HỢP</span><span id="addr-plant-text" class="font-body text-[10px] leading-snug text-light-on-surface-variant">KCN Phú Mỹ 2 (BR-VT) &amp; KKT Dung Quất (Quảng Ngãi)</span></div>
+        <div class="flex flex-col gap-0.5"><span id="addr-intl-title" class="font-mono text-[10px] leading-tight tracking-wider text-light-primary">LIÊN HỆ QUỐC TẾ</span><span id="addr-intl-text" class="font-mono text-[10px] leading-snug text-light-on-surface-variant tabular-nums">028 3822 xxxx · lienhe@nklamweb.com</span></div>
+      </div>
+    </main>
+
+    <footer class="relative z-10 shrink-0 flex items-end justify-between gap-2 px-5 pb-3 pt-1.5 border-t border-light-outline-variant/60">
+      <div class="flex flex-col">
+        <span class="font-label text-label-sm uppercase tracking-widest text-light-on-surface" data-i18n="companyName">CÔNG TY CỔ PHẦN NAM LONG STEEL</span>
+        <span class="font-mono text-mono-code text-light-on-surface-variant" data-i18n="companyLoc">Dung Quất &amp; Cái Mép · 028 3822 xxxx</span>
+      </div>
+      <a href="../mobile-home/TrangChuMobile.html" class="inline-flex items-center gap-0.5 font-label text-[10px] leading-none uppercase tracking-wider text-light-primary shrink-0">
+        <span data-i18n="backToTop">Đầu trang</span>
+        <span class="material-symbols-outlined text-sm leading-none" aria-hidden="true">north</span>
+      </a>
+    </footer>
+  </div>
+
+  <dialog id="nav-drawer" data-component-id="drawer-right" data-component-type="drawer" data-component-variant="right" aria-labelledby="drawer-title" class="m-0 ml-auto h-full max-h-none w-full max-w-sm bg-light-surface text-light-on-surface border-l border-light-outline-variant p-0 overflow-hidden">
+    <div class="relative h-full flex flex-col justify-between bg-steel-atmosphere">
+      <div class="absolute inset-0 bg-technical-grid opacity-70 pointer-events-none" aria-hidden="true"></div>
+      <header class="relative z-10 flex items-center justify-between px-6 py-4 border-b border-light-outline-variant bg-light-surface/80 backdrop-blur-sm">
+        <div class="flex items-center gap-3"><svg width="26" height="20" viewBox="0 0 32 24" fill="none" aria-hidden="true" class="text-light-primary shrink-0"><polygon points="0,0 12,0 22,12 12,24 0,24 10,12" fill="currentColor"></polygon><polygon points="16,0 22,0 32,12 22,24 16,24 26,12" fill="#9E6B43"></polygon></svg><div class="flex flex-col"><h2 id="drawer-title" class="font-headline text-title-md uppercase tracking-widest text-light-on-surface leading-none">NAM LONG</h2><span class="font-mono text-mono-code uppercase tracking-widest text-light-secondary mt-0.5">STEEL · MOBILE</span></div></div>
+        <button id="close-nav-drawer" type="button" aria-label="Đóng menu" class="inline-flex items-center justify-center w-10 h-10 border border-light-outline-variant bg-light-surface rounded-sm text-light-on-surface"><span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span></button>
+      </header>
+      <nav class="relative z-10 flex-1 overflow-y-auto px-6 py-4 flex flex-col justify-center gap-1">
+        <a href="../mobile-home/TrangChuMobile.html" class="flex items-center justify-between gap-3 px-3.5 py-2.5 rounded-sm border-l-2 border-transparent text-light-on-surface hover:bg-light-surface-container/60"><div class="flex items-center gap-3"><span class="font-mono text-mono-code text-light-on-surface-variant w-5">01</span><span class="font-headline text-title-lg" data-i18n="nav01">Trang chủ</span></div></a>
+        <a href="../mobile-about/GioiThieuMobile.html" class="flex items-center justify-between gap-3 px-3.5 py-2.5 rounded-sm border-l-2 border-transparent text-light-on-surface hover:bg-light-surface-container/60"><div class="flex items-center gap-3"><span class="font-mono text-mono-code text-light-on-surface-variant w-5">02</span><span class="font-headline text-title-lg" data-i18n="nav02">Giới thiệu</span></div></a>
+        <a href="../mobile-products/SanPhamMobile.html" class="flex items-center justify-between gap-3 px-3.5 py-2.5 rounded-sm border-l-2 border-transparent text-light-on-surface hover:bg-light-surface-container/60"><div class="flex items-center gap-3"><span class="font-mono text-mono-code text-light-on-surface-variant w-5">03</span><span class="font-headline text-title-lg" data-i18n="nav03">Sản phẩm</span></div></a>
+        <a href="../mobile-capabilities/NangLucSanXuatMobile.html" class="flex items-center justify-between gap-3 px-3.5 py-2.5 rounded-sm border-l-2 border-transparent text-light-on-surface hover:bg-light-surface-container/60"><div class="flex items-center gap-3"><span class="font-mono text-mono-code text-light-on-surface-variant w-5">04</span><span class="font-headline text-title-lg" data-i18n="nav04">Năng lực sản xuất</span></div></a>
+        <a href="../mobile-projects/DuAnMobile.html" class="flex items-center justify-between gap-3 px-3.5 py-2.5 rounded-sm border-l-2 border-transparent text-light-on-surface hover:bg-light-surface-container/60"><div class="flex items-center gap-3"><span class="font-mono text-mono-code text-light-on-surface-variant w-5">05</span><span class="font-headline text-title-lg" data-i18n="nav05">Dự án</span></div></a>
+        <a href="../mobile-news-careers/TinTucTuyenDungMobile.html" class="flex items-center justify-between gap-3 px-3.5 py-2.5 rounded-sm border-l-2 border-transparent text-light-on-surface hover:bg-light-surface-container/60"><div class="flex items-center gap-3"><span class="font-mono text-mono-code text-light-on-surface-variant w-5">06</span><span class="font-headline text-title-lg" data-i18n="nav06">Tin tức &amp; Tuyển dụng</span></div></a>
+        <a href="LienHeMobile.html" class="flex items-center justify-between gap-3 px-3.5 py-2.5 rounded-sm border-l-2 border-light-primary bg-light-surface-container/75 text-light-primary"><div class="flex items-center gap-3"><span class="font-mono text-mono-code text-light-secondary w-5">07</span><span class="font-headline text-title-lg" data-i18n="nav07">Liên hệ</span></div><span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span></a>
+      </nav>
+      <footer class="relative z-10 px-6 py-4 border-t border-light-outline-variant bg-light-surface/75 flex items-center justify-between gap-3">
+        <div class="flex flex-col"><span class="font-label text-label-sm uppercase tracking-widest text-light-on-surface">NAM LONG STEEL</span><span class="font-mono text-mono-code text-light-on-surface-variant">028 3822 xxxx</span></div>
+        <a href="LienHeMobile.html" class="inline-flex items-center gap-1.5 px-3 py-2 bg-light-primary text-light-on-primary font-label text-label-sm uppercase tracking-widest rounded-sm"><span data-i18n="drawerQuote">Báo giá</span><span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span></a>
+      </footer>
+    </div>
+  </dialog>
+
+  <script>
+    (function () {
+      let lang = 'vi', tab = 'rfq';
+      const d = document.getElementById('nav-drawer'), o = document.getElementById('open-nav-drawer'), c = document.getElementById('close-nav-drawer');
+      function openD() { d.showModal(); requestAnimationFrame(function () { requestAnimationFrame(function () { d.classList.add('is-open'); }); }); }
+      function closeD() { d.classList.remove('is-open'); setTimeout(function () { if (d.open) d.close(); }, 460); }
+      o.addEventListener('click', openD); c.addEventListener('click', closeD);
+      d.addEventListener('cancel', function (e) { e.preventDefault(); closeD(); }); d.addEventListener('click', function (e) { if (e.target === d) closeD(); });
+
+      const tRfq = document.getElementById('tab-btn-rfq'), tCt = document.getElementById('tab-btn-contact');
+      const pRfq = document.getElementById('panel-rfq'), pCt = document.getElementById('panel-contact'), msg = document.getElementById('rfq-sent-msg');
+      const I18N = {
+        vi: { eyebrow: 'LIÊN HỆ · 07 / 07', headline: 'Kết nối trực tiếp bộ phận kinh doanh & kỹ thuật.', tabRfq: 'Báo giá', tabCt: 'Liên hệ', sla: 'PHẢN HỒI ≤ 24H', comp: 'Doanh nghiệp', email: 'Email liên hệ', cat: 'Chủng loại thép', vol: 'Khối lượng (Tấn)', name: 'Họ tên', msgLbl: 'Nội dung', subRfq: 'GỬI YÊU CẦU BÁO GIÁ', subCt: 'GỬI TIN NHẮN LIÊN HỆ', sentRfq: 'Đã tiếp nhận yêu cầu báo giá. Kỹ sư sẽ phản hồi trong 24 giờ.', sentCt: 'Đã tiếp nhận nội dung liên hệ. Chúng tôi sẽ phản hồi sớm nhất.', offT: 'VĂN PHÒNG TP.HCM', offD: 'Tòa nhà Nam Long Steel, Quận 1, TP. Hồ Chí Minh', plT: 'NHÀ MÁY LIÊN HỢP', plD: 'KCN Phú Mỹ 2 (BR-VT) & KKT Dung Quất (Quảng Ngãi)', inT: 'LIÊN HỆ QUỐC TẾ', inD: '028 3822 xxxx · lienhe@nklamweb.com', companyName: 'CÔNG TY CỔ PHẦN NAM LONG STEEL', companyLoc: 'Dung Quất & Cái Mép · 028 3822 xxxx', backToTop: 'Đầu trang', nav01: 'Trang chủ', nav02: 'Giới thiệu', nav03: 'Sản phẩm', nav04: 'Năng lực sản xuất', nav05: 'Dự án', nav06: 'Tin tức & Tuyển dụng', nav07: 'Liên hệ', drawerQuote: 'Báo giá' },
+        en: { eyebrow: 'CONTACT · 07 / 07', headline: 'Connect directly with commercial & technical teams.', tabRfq: 'Quotation', tabCt: 'Contact', sla: 'RESPONSE ≤ 24H', comp: 'Company', email: 'Contact Email', cat: 'Steel Grade', vol: 'Volume (MT)', name: 'Full Name', msgLbl: 'Message', subRfq: 'SUBMIT QUOTE REQUEST', subCt: 'SEND MESSAGE', sentRfq: 'Quote request received. Our engineer will reply within 24 hours.', sentCt: 'Message received. Our team will respond shortly.', offT: 'HCMC HEADQUARTERS', offD: 'Nam Long Steel Tower, District 1, Ho Chi Minh City', plT: 'INTEGRATED MILLS', plD: 'Phu My 2 IP & Dung Quat EZ', inT: 'INTERNATIONAL DESK', inD: '+84 28 3822 xxxx · lienhe@nklamweb.com', companyName: 'NAM LONG STEEL CORPORATION', companyLoc: 'Dung Quat & Cai Mep · +84 28 3822 xxxx', backToTop: 'Top', nav01: 'Home', nav02: 'About Us', nav03: 'Products', nav04: 'Capabilities', nav05: 'Projects', nav06: 'News & Careers', nav07: 'Contact', drawerQuote: 'Quote' }
+      };
+      const catWrap = document.getElementById('rfq-category-wrap'), catBtn = document.getElementById('rfq-category-btn'), catMenu = document.getElementById('rfq-category-menu'), catVal = document.getElementById('rfq-category-val'), catSel = document.getElementById('rfq-category'), catOpts = document.querySelectorAll('.custom-select-opt');
+      let catIdx = 0;
+      const CAT_OPTS = {
+        vi: ['Thép hình H / I / U / V', 'Thép cuộn cán nóng (HRC)', 'Thép thanh vằn xây dựng', 'Tôn mạ & Ống thép hàn', 'Sản phẩm thép khác'],
+        en: ['Structural Steel H / I / U / V', 'Hot-Rolled Coils (HRC)', 'Deformed Rebar', 'Galvanized & Welded Pipes', 'Other Steel Products']
+      };
+      function closeCat() { catMenu.classList.remove('is-open'); catBtn.setAttribute('aria-expanded', 'false'); }
+      function openCat() { catMenu.classList.add('is-open'); catBtn.setAttribute('aria-expanded', 'true'); }
+      function selectCat(idx) {
+        catIdx = Number(idx);
+        catSel.value = String(catIdx);
+        catVal.textContent = CAT_OPTS[lang][catIdx];
+        catOpts.forEach(function (el) {
+          const active = Number(el.getAttribute('data-idx')) === catIdx;
+          el.setAttribute('aria-selected', active ? 'true' : 'false');
+          el.className = active
+            ? 'custom-select-opt cursor-pointer px-2.5 py-2 flex items-center justify-between gap-2 font-body text-body-md bg-light-surface-container/85 text-light-primary font-medium border-l-2 border-light-primary transition-colors'
+            : 'custom-select-opt cursor-pointer px-2.5 py-2 flex items-center justify-between gap-2 font-body text-body-md text-light-on-surface border-l-2 border-transparent hover:bg-light-surface-container/50 transition-colors';
+          const chk = el.querySelector('.opt-check');
+          if (chk) chk.classList.toggle('opacity-0', !active);
+        });
+      }
+      catBtn.addEventListener('click', function (e) { e.stopPropagation(); catMenu.classList.contains('is-open') ? closeCat() : openCat(); });
+      catOpts.forEach(function (el) { el.addEventListener('click', function () { selectCat(el.getAttribute('data-idx')); closeCat(); }); });
+      document.addEventListener('click', function (e) { if (catWrap && !catWrap.contains(e.target)) closeCat(); });
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeCat(); });
+
+      function switchTab(t) {
+        tab = t; const isR = t === 'rfq'; msg.hidden = true; closeCat();
+        tRfq.className = isR ? 'pb-1.5 border-b-2 border-light-primary font-label text-label-sm uppercase tracking-widest text-light-primary' : 'pb-1.5 border-b-2 border-transparent font-label text-label-sm uppercase tracking-widest text-light-on-surface-variant';
+        tCt.className = !isR ? 'pb-1.5 border-b-2 border-light-primary font-label text-label-sm uppercase tracking-widest text-light-primary' : 'pb-1.5 border-b-2 border-transparent font-label text-label-sm uppercase tracking-widest text-light-on-surface-variant';
+        pRfq.hidden = !isR; pCt.hidden = isR;
+        document.getElementById('rfq-company').required = isR; document.getElementById('rfq-email').required = isR;
+        document.getElementById('ct-name').required = !isR; document.getElementById('ct-email').required = !isR; document.getElementById('ct-message').required = !isR;
+        document.getElementById('btn-submit-label').textContent = isR ? I18N[lang].subRfq : I18N[lang].subCt;
+      }
+      tRfq.addEventListener('click', function () { switchTab('rfq'); });
+      tCt.addEventListener('click', function () { switchTab('contact'); });
+      document.getElementById('contact-rfq-form').addEventListener('submit', function (e) {
+        e.preventDefault(); closeCat(); msg.textContent = tab === 'rfq' ? I18N[lang].sentRfq : I18N[lang].sentCt; msg.hidden = false;
+      });
+
+      const btnVi = document.getElementById('lang-vi'), btnEn = document.getElementById('lang-en');
+      function setLang(l) {
+        lang = l; document.documentElement.lang = l; const t = I18N[l];
+        document.getElementById('contact-eyebrow').textContent = t.eyebrow; document.getElementById('contact-headline').textContent = t.headline;
+        tRfq.textContent = t.tabRfq; tCt.textContent = t.tabCt; document.getElementById('form-panel-sla').textContent = t.sla;
+        document.getElementById('lbl-company').textContent = t.comp; document.getElementById('lbl-email').textContent = t.email;
+        document.getElementById('lbl-category').textContent = t.cat; document.getElementById('lbl-volume').textContent = t.vol;
+        catOpts.forEach(function (el, i) { const tx = el.querySelector('.opt-text'); if (tx && CAT_OPTS[l][i]) tx.textContent = CAT_OPTS[l][i]; if (catSel.options[i]) catSel.options[i].textContent = CAT_OPTS[l][i]; });
+        catVal.textContent = CAT_OPTS[l][catIdx];
+        document.getElementById('lbl-ct-name').textContent = t.name; document.getElementById('lbl-ct-email').textContent = t.email; document.getElementById('lbl-ct-message').textContent = t.msgLbl;
+        document.getElementById('btn-submit-label').textContent = tab === 'rfq' ? t.subRfq : t.subCt;
+        document.getElementById('addr-office-title').textContent = t.offT; document.getElementById('addr-office-text').textContent = t.offD;
+        document.getElementById('addr-plant-title').textContent = t.plT; document.getElementById('addr-plant-text').textContent = t.plD;
+        document.getElementById('addr-intl-title').textContent = t.inT; document.getElementById('addr-intl-text').textContent = t.inD;
+        document.querySelectorAll('[data-i18n]').forEach(function (el) { const k = el.getAttribute('data-i18n'); if (t[k]) el.textContent = t[k]; });
+        btnVi.className = l === 'vi' ? 'px-3 h-full text-light-primary bg-light-surface-container transition-colors' : 'px-3 h-full text-light-on-surface-variant hover:text-light-primary transition-colors';
+        btnEn.className = l === 'en' ? 'px-3 h-full text-light-primary bg-light-surface-container transition-colors' : 'px-3 h-full text-light-on-surface-variant hover:text-light-primary transition-colors';
+      }
+      btnVi.addEventListener('click', function () { setLang('vi'); });
+      btnEn.addEventListener('click', function () { setLang('en'); });
+    })();
+  </script>
+
+
+</body></html>

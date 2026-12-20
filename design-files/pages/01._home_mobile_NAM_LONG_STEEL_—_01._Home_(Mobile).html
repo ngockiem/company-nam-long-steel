@@ -1,0 +1,383 @@
+<!DOCTYPE html><html lang="vi" class="h-full overflow-hidden"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NAM LONG STEEL — 01. Home (Mobile)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'architectural-white': '#F7F8F9',
+        'steel-mist': '#E9EEF2',
+        'forge-charcoal': '#11151A',
+        'marine-slate': '#0B4F6C',
+        'brushed-steel': '#CBD4DC',
+        'mill-scale': '#9E6B43',
+        'light-primary': '#0B4F6C',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E3F3FF',
+        'light-on-primary-container': '#00344A',
+        'light-secondary': '#82542E',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEDE3',
+        'light-on-secondary-container': '#4C2704',
+        'light-surface': '#F7F8F9',
+        'light-surface-container-low': '#EFF3F6',
+        'light-surface-container': '#E9EEF2',
+        'light-surface-container-high': '#E0E6EC',
+        'light-on-surface': '#11151A',
+        'light-on-surface-variant': '#41484D',
+        'light-outline': '#71787E',
+        'light-outline-variant': '#CBD4DC',
+        'dark-primary': '#97CDEF',
+        'dark-on-primary': '#00344A',
+        'dark-primary-container': '#0B4F6C',
+        'dark-on-primary-container': '#E3F3FF',
+        'dark-secondary': '#F8BA8B',
+        'dark-on-secondary': '#4C2704',
+        'dark-secondary-container': '#6A3F1B',
+        'dark-on-secondary-container': '#FFDCC4',
+        'dark-surface': '#11151A',
+        'dark-surface-container-low': '#181C21',
+        'dark-surface-container': '#1C2127',
+        'dark-surface-container-high': '#262B33',
+        'dark-on-surface': '#F7F8F9',
+        'dark-on-surface-variant': '#CBD4DC',
+        'dark-outline': '#8A9298',
+        'dark-outline-variant': '#2E3640',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '2px',
+        'md': '4px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'gutter-2xl': '48px',
+        'section-sm': '64px',
+        'section-lg': '112px',
+        'page-margin': '48px',
+      },
+      fontFamily: {
+        'display': ['"Alata"', 'sans-serif'],
+        'headline': ['"Alata"', 'sans-serif'],
+        'title': ['"Roboto"', 'sans-serif'],
+        'body': ['"Roboto"', 'sans-serif'],
+        'label': ['"Roboto"', 'sans-serif'],
+        'mono': ['"Roboto"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['64px', { lineHeight: '68px', letterSpacing: '-1.5px', fontWeight: '400' }],
+        'display-xl-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-1.0px', fontWeight: '400' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '400' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.6px', fontWeight: '400' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.3px', fontWeight: '400' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '400' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '1.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '1.4px', fontWeight: '600' }],
+        'mono-metric': ['28px', { lineHeight: '32px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'mono-code': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'chevron-reveal': '500ms',
+        'drawer-enter': '280ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'chevron-reveal': '0ms',
+        'drawer-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'chevron-reveal': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'drawer-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <script>
+    if (window.tailwind && window.tailwind.config && window.tailwind.config.theme && window.tailwind.config.theme.extend) {
+      window.tailwind.config.theme.extend.fontFamily = {
+        display: ['"Alata"', 'sans-serif'],
+        headline: ['"Alata"', 'sans-serif'],
+        title: ['"Roboto"', 'sans-serif'],
+        body: ['"Roboto"', 'sans-serif'],
+        label: ['"Roboto"', 'sans-serif'],
+        mono: ['"Roboto"', 'sans-serif'],
+      };
+    }
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Alata&amp;family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    .bg-technical-grid {
+      background-image:
+        linear-gradient(to right, rgba(11, 79, 108, 0.045) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(11, 79, 108, 0.045) 1px, transparent 1px),
+        linear-gradient(to right, rgba(11, 79, 108, 0.02) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(11, 79, 108, 0.02) 1px, transparent 1px);
+      background-size: 96px 96px, 96px 96px, 24px 24px, 24px 24px;
+      background-position: -1px -1px;
+    }
+    .bg-steel-atmosphere {
+      background:
+        radial-gradient(circle at 82% 28%, rgba(11, 79, 108, 0.065) 0%, rgba(233, 238, 242, 0.45) 42%, transparent 74%),
+        linear-gradient(135deg, #F7F8F9 0%, #F1F4F7 55%, #E9EEF2 100%);
+    }
+    dialog#nav-drawer {
+      margin: 0 0 0 auto;
+      transform: translateX(100%);
+      opacity: 0;
+      box-shadow: -24px 0 64px rgba(17, 21, 26, 0.14);
+      transition: transform 0.52s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.42s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    dialog#nav-drawer.is-open { transform: translateX(0); opacity: 1; }
+    dialog#nav-drawer::backdrop { background: rgba(17, 21, 26, 0); backdrop-filter: blur(0px); transition: background-color 0.46s ease, backdrop-filter 0.46s ease; }
+    dialog#nav-drawer.is-open::backdrop { background: rgba(17, 21, 26, 0.46); backdrop-filter: blur(5px); }
+    @keyframes scrollArrowDrop {
+      0% { transform: translateY(-6px); opacity: 0; }
+      22% { transform: translateY(-2px); opacity: 1; }
+      72% { transform: translateY(7px); opacity: 1; }
+      100% { transform: translateY(12px); opacity: 0; }
+    }
+    .animate-scroll-drop { animation: scrollArrowDrop 2s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+    .bento-photo { filter: saturate(0.68) contrast(1.06) brightness(1.02); }
+    .bento-card { perspective: 1400px; }
+    .bento-inner {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      transform-style: preserve-3d;
+      transition: transform var(--flip-duration, 1.15s) cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .bento-card.is-flipped .bento-inner { transform: rotateY(180deg); }
+    .bento-face {
+      position: absolute;
+      inset: 0;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      transition: opacity 0.25s ease, visibility 0s linear 0.25s;
+    }
+    .bento-card.is-flipped .bento-face:not(.bento-back) { opacity: 0; visibility: hidden; pointer-events: none; }
+    .bento-card:not(.is-flipped) .bento-back { opacity: 0; visibility: hidden; pointer-events: none; }
+    .bento-back { transform: rotateY(180deg); }
+  </style>
+</head>
+<body class="flex flex-col h-full overflow-hidden bg-light-surface text-light-on-surface font-body antialiased selection:bg-marine-slate selection:text-light-on-primary">
+
+  <header class="relative shrink-0 z-40 flex items-center justify-between px-5 py-3 bg-light-surface border-b border-light-outline-variant/60">
+    <a href="TrangChuMobile.html" class="inline-flex items-center gap-gutter-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+      <svg width="30" height="22" viewBox="0 0 32 24" fill="none" aria-hidden="true" class="text-light-primary shrink-0">
+        <polygon points="0,0 12,0 22,12 12,24 0,24 10,12" fill="currentColor"></polygon>
+        <polygon points="16,0 22,0 32,12 22,24 16,24 26,12" fill="#9E6B43"></polygon>
+      </svg>
+      <div class="flex flex-col">
+        <span class="font-headline text-title-md tracking-widest uppercase text-light-on-surface leading-none" data-design-text-token="title-md">NAM LONG</span>
+        <span class="font-mono text-mono-code uppercase text-light-on-surface-variant mt-0.5" data-design-text-token="mono-code">STEEL</span>
+      </div>
+    </a>
+
+    <div class="flex items-center gap-gutter-sm">
+      <div role="group" aria-label="Chọn ngôn ngữ" class="inline-flex items-center h-10 border border-light-outline-variant rounded-sm bg-light-surface font-label text-label-sm tracking-widest">
+        <button id="lang-vi" type="button" class="px-3 h-full text-light-primary bg-light-surface-container transition-colors">VI</button>
+        <span class="w-px h-4 bg-light-outline-variant" aria-hidden="true"></span>
+        <button id="lang-en" type="button" class="px-3 h-full text-light-on-surface-variant hover:text-light-primary transition-colors">EN</button>
+      </div>
+      <button id="open-nav-drawer" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Mở danh mục điều hướng" class="inline-flex items-center justify-center w-10 h-10 border border-light-outline-variant bg-light-surface text-light-on-surface rounded-sm hover:border-light-primary hover:text-light-primary transition-colors">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+      </button>
+    </div>
+  </header>
+
+  <div class="relative flex-1 min-h-0 w-full overflow-hidden bg-steel-atmosphere flex flex-col">
+    <div class="absolute inset-0 pointer-events-none z-0 overflow-hidden" aria-hidden="true">
+      <div class="absolute inset-0 bg-technical-grid" style="-webkit-mask-image: radial-gradient(ellipse 85% 80% at 50% 45%, #000 35%, transparent 100%); mask-image: radial-gradient(ellipse 85% 80% at 50% 45%, #000 35%, transparent 100%);"></div>
+    </div>
+
+    <main class="relative z-10 flex-1 min-h-0 flex flex-col justify-center px-5 py-4 gap-5 overflow-y-auto">
+      <div class="flex flex-col gap-2.5">
+        <div class="inline-flex items-center gap-3 self-start">
+          <span class="w-6 h-0.5 bg-mill-scale" aria-hidden="true"></span>
+          <span class="font-label text-label-sm uppercase tracking-widest text-light-secondary" data-i18n="heroEyebrow">NAM LONG STEEL · 01 / 07</span>
+        </div>
+
+        <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="headline-lg-mobile" data-i18n="heroHeadline" class="font-headline text-headline-lg-mobile text-light-on-surface text-balance">Bản lĩnh thép Việt cho những công trình thế kỷ.</h1>
+
+        <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-md" data-i18n="heroLead" class="font-body text-body-md text-light-on-surface-variant text-pretty">Tổ hợp luyện phôi lò điện hồ quang, cán thép hình chính xác và cảng xuất khẩu nước sâu hàng đầu Việt Nam.</p>
+
+        <a href="../mobile-about/GioiThieuMobile.html" class="inline-flex items-center gap-2 self-start font-label text-label-sm uppercase tracking-widest text-light-primary hover:text-light-secondary transition-colors">
+          <span data-i18n="scrollCue">Khám phá hành trình thép</span>
+          <span class="material-symbols-outlined text-title-md animate-scroll-drop" aria-hidden="true">south</span>
+        </a>
+      </div>
+
+      <!-- Mobile Bento Flip Grid (All 5 Desktop Visuals & Metrics) -->
+      <div class="grid grid-cols-2 gap-2 w-full">
+        <div class="bento-card col-span-2 h-24 cursor-pointer" style="--flip-duration: 1.2s;" data-delay="2200" data-interval="7500" tabindex="0" role="button" aria-label="Năm thành lập 2006">
+          <div class="bento-inner">
+            <div class="bento-face overflow-hidden rounded-sm border border-light-outline-variant bg-light-surface-container">
+              <img src="images/image_1.png" alt="Mối nối kết cấu thép hình chữ H Nam Long Steel" class="bento-photo w-full h-full object-cover">
+            </div>
+            <div class="bento-face bento-back overflow-hidden rounded-sm border border-light-outline-variant bg-light-surface text-light-on-surface px-3.5 py-2.5 flex flex-col justify-between">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-label text-[10px] leading-none uppercase tracking-wider text-light-secondary whitespace-nowrap" data-i18n="card1Label">NĂM THÀNH LẬP</span>
+                <span class="w-1.5 h-1.5 bg-light-primary rounded-full shrink-0" aria-hidden="true"></span>
+              </div>
+              <span class="font-headline text-headline-lg text-light-primary tabular-nums leading-none">2006</span>
+              <p class="font-body text-[11px] leading-none text-light-on-surface-variant whitespace-nowrap truncate" data-i18n="card1Desc">Thép kết cấu chuẩn ASTM, JIS &amp; EN</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="bento-card h-20 cursor-pointer" style="--flip-duration: 1.05s;" data-delay="3800" data-interval="6300" tabindex="0" role="button" aria-label="Công suất 2.4 triệu tấn">
+          <div class="bento-inner">
+            <div class="bento-face overflow-hidden rounded-sm border border-light-outline-variant bg-light-surface-container">
+              <img src="images/image_2.png" alt="Cận cảnh thép thanh vằn Nam Long Steel" class="bento-photo w-full h-full object-cover">
+            </div>
+            <div class="bento-face bento-back overflow-hidden rounded-sm border border-light-outline-variant bg-light-surface-container text-light-on-surface px-3 py-2 flex flex-col justify-between">
+              <span class="font-label text-[10px] leading-none uppercase tracking-wider text-light-secondary whitespace-nowrap" data-i18n="card2Label">TẤN / NĂM</span>
+              <span class="font-headline text-headline-lg-mobile text-light-primary tabular-nums leading-none">2.4M</span>
+              <p class="font-body text-[11px] leading-none text-light-on-surface-variant whitespace-nowrap truncate" data-i18n="card2Desc">Công suất luyện &amp; cán</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="bento-card h-20 cursor-pointer" style="--flip-duration: 1.35s;" data-delay="1600" data-interval="8400" tabindex="0" role="button" aria-label="Cảng nước sâu 50K DWT">
+          <div class="bento-inner">
+            <div class="bento-face overflow-hidden rounded-sm border border-light-outline-variant bg-light-surface-container">
+              <img src="images/image_3.png" alt="Cận cảnh cuộn thép cán nguội Nam Long Steel" class="bento-photo w-full h-full object-cover">
+            </div>
+            <div class="bento-face bento-back overflow-hidden rounded-sm border border-light-outline-variant bg-light-surface text-light-on-surface px-3 py-2 flex flex-col justify-between">
+              <span class="font-label text-[10px] leading-none uppercase tracking-wider text-light-secondary whitespace-nowrap" data-i18n="card3Label">DWT CẢNG BIỂN</span>
+              <span class="font-headline text-headline-lg-mobile text-light-primary tabular-nums leading-none">50K</span>
+              <p class="font-body text-[11px] leading-none text-light-on-surface-variant whitespace-nowrap truncate" data-i18n="card3Desc">Cầu cảng xuất khẩu</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="bento-card h-20 cursor-pointer" style="--flip-duration: 1.18s;" data-delay="5200" data-interval="7200" tabindex="0" role="button" aria-label="Hơn 320 công trình trọng điểm">
+          <div class="bento-inner">
+            <div class="bento-face overflow-hidden rounded-sm border border-light-outline-variant bg-light-surface-container">
+              <img src="images/image_4.png" alt="Mối nối khung thép hình công trình trọng điểm" class="bento-photo w-full h-full object-cover scale-110">
+            </div>
+            <div class="bento-face bento-back overflow-hidden rounded-sm border border-light-outline-variant bg-light-surface-container text-light-on-surface px-3 py-2 flex flex-col justify-between">
+              <span class="font-label text-[10px] leading-none uppercase tracking-wider text-light-secondary whitespace-nowrap" data-i18n="card4Label">CÔNG TRÌNH</span>
+              <span class="font-headline text-headline-lg-mobile text-light-primary tabular-nums leading-none">320+</span>
+              <p class="font-body text-[11px] leading-none text-light-on-surface-variant whitespace-nowrap truncate" data-i18n="card4Desc">Dự án trọng điểm</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="bento-card h-20 cursor-pointer" style="--flip-duration: 1.42s;" data-delay="3100" data-interval="9100" tabindex="0" role="button" aria-label="Hơn 15 quốc gia xuất khẩu">
+          <div class="bento-inner">
+            <div class="bento-face overflow-hidden rounded-sm border border-light-outline-variant bg-light-surface-container">
+              <img src="images/image_5.png" alt="Tôn mạ kẽm và ống thép công nghiệp Nam Long Steel" class="bento-photo w-full h-full object-cover">
+            </div>
+            <div class="bento-face bento-back overflow-hidden rounded-sm border border-light-outline-variant bg-light-surface text-light-on-surface px-3 py-2 flex flex-col justify-between">
+              <span class="font-label text-[10px] leading-none uppercase tracking-wider text-light-secondary whitespace-nowrap" data-i18n="card5Label">QUỐC GIA</span>
+              <span class="font-headline text-headline-lg-mobile text-light-primary tabular-nums leading-none">15+</span>
+              <p class="font-body text-[11px] leading-none text-light-on-surface-variant whitespace-nowrap truncate" data-i18n="card5Desc">Thị trường xuất khẩu</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- Right-Sliding Drawer -->
+  <dialog id="nav-drawer" data-component-id="drawer-right" data-component-type="drawer" data-component-variant="right" aria-labelledby="drawer-title" class="m-0 ml-auto h-full max-h-none w-full max-w-sm bg-light-surface text-light-on-surface border-l border-light-outline-variant p-0 overflow-hidden">
+    <div class="relative h-full flex flex-col justify-between bg-steel-atmosphere">
+      <div class="absolute inset-0 bg-technical-grid opacity-70 pointer-events-none" aria-hidden="true"></div>
+      <header class="relative z-10 flex items-center justify-between px-6 py-4 border-b border-light-outline-variant bg-light-surface/80 backdrop-blur-sm">
+        <div class="flex items-center gap-3">
+          <svg width="26" height="20" viewBox="0 0 32 24" fill="none" aria-hidden="true" class="text-light-primary shrink-0">
+            <polygon points="0,0 12,0 22,12 12,24 0,24 10,12" fill="currentColor"></polygon>
+            <polygon points="16,0 22,0 32,12 22,24 16,24 26,12" fill="#9E6B43"></polygon>
+          </svg>
+          <div class="flex flex-col">
+            <h2 id="drawer-title" class="font-headline text-title-md uppercase tracking-widest text-light-on-surface leading-none">NAM LONG</h2>
+            <span class="font-mono text-mono-code uppercase tracking-widest text-light-secondary mt-0.5">STEEL · MOBILE</span>
+          </div>
+        </div>
+        <button id="close-nav-drawer" type="button" aria-label="Đóng menu" class="inline-flex items-center justify-center w-10 h-10 border border-light-outline-variant bg-light-surface rounded-sm text-light-on-surface hover:border-light-primary hover:bg-light-primary hover:text-light-on-primary transition-all">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </header>
+      <nav class="relative z-10 flex-1 overflow-y-auto px-6 py-4 flex flex-col justify-center gap-1">
+        <a href="TrangChuMobile.html" class="flex items-center justify-between gap-3 px-3.5 py-2.5 rounded-sm border-l-2 border-light-primary bg-light-surface-container/75 text-light-primary"><div class="flex items-center gap-3"><span class="font-mono text-mono-code text-light-secondary w-5">01</span><span class="font-headline text-title-lg" data-i18n="nav01">Trang chủ</span></div><span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span></a>
+        <a href="../mobile-about/GioiThieuMobile.html" class="flex items-center justify-between gap-3 px-3.5 py-2.5 rounded-sm border-l-2 border-transparent text-light-on-surface hover:bg-light-surface-container/60 hover:text-light-primary"><div class="flex items-center gap-3"><span class="font-mono text-mono-code text-light-on-surface-variant w-5">02</span><span class="font-headline text-title-lg" data-i18n="nav02">Giới thiệu</span></div></a>
+        <a href="../mobile-products/SanPhamMobile.html" class="flex items-center justify-between gap-3 px-3.5 py-2.5 rounded-sm border-l-2 border-transparent text-light-on-surface hover:bg-light-surface-container/60 hover:text-light-primary"><div class="flex items-center gap-3"><span class="font-mono text-mono-code text-light-on-surface-variant w-5">03</span><span class="font-headline text-title-lg" data-i18n="nav03">Sản phẩm</span></div></a>
+        <a href="../mobile-capabilities/NangLucSanXuatMobile.html" class="flex items-center justify-between gap-3 px-3.5 py-2.5 rounded-sm border-l-2 border-transparent text-light-on-surface hover:bg-light-surface-container/60 hover:text-light-primary"><div class="flex items-center gap-3"><span class="font-mono text-mono-code text-light-on-surface-variant w-5">04</span><span class="font-headline text-title-lg" data-i18n="nav04">Năng lực sản xuất</span></div></a>
+        <a href="../mobile-projects/DuAnMobile.html" class="flex items-center justify-between gap-3 px-3.5 py-2.5 rounded-sm border-l-2 border-transparent text-light-on-surface hover:bg-light-surface-container/60 hover:text-light-primary"><div class="flex items-center gap-3"><span class="font-mono text-mono-code text-light-on-surface-variant w-5">05</span><span class="font-headline text-title-lg" data-i18n="nav05">Dự án</span></div></a>
+        <a href="../mobile-news-careers/TinTucTuyenDungMobile.html" class="flex items-center justify-between gap-3 px-3.5 py-2.5 rounded-sm border-l-2 border-transparent text-light-on-surface hover:bg-light-surface-container/60 hover:text-light-primary"><div class="flex items-center gap-3"><span class="font-mono text-mono-code text-light-on-surface-variant w-5">06</span><span class="font-headline text-title-lg" data-i18n="nav06">Tin tức &amp; Tuyển dụng</span></div></a>
+        <a href="../mobile-contact/LienHeMobile.html" class="flex items-center justify-between gap-3 px-3.5 py-2.5 rounded-sm border-l-2 border-transparent text-light-on-surface hover:bg-light-surface-container/60 hover:text-light-primary"><div class="flex items-center gap-3"><span class="font-mono text-mono-code text-light-on-surface-variant w-5">07</span><span class="font-headline text-title-lg" data-i18n="nav07">Liên hệ</span></div></a>
+      </nav>
+      <footer class="relative z-10 px-6 py-4 border-t border-light-outline-variant bg-light-surface/75 flex items-center justify-between gap-3">
+        <div class="flex flex-col"><span class="font-label text-label-sm uppercase tracking-widest text-light-on-surface">NAM LONG STEEL</span><span class="font-mono text-mono-code text-light-on-surface-variant">028 3822 xxxx</span></div>
+        <a href="../mobile-contact/LienHeMobile.html" class="inline-flex items-center gap-1.5 px-3 py-2 bg-light-primary text-light-on-primary font-label text-label-sm uppercase tracking-widest rounded-sm"><span data-i18n="drawerQuote">Báo giá</span><span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span></a>
+      </footer>
+    </div>
+  </dialog>
+
+  <script>
+    (function () {
+      const d = document.getElementById('nav-drawer'), o = document.getElementById('open-nav-drawer'), c = document.getElementById('close-nav-drawer');
+      function openD() { d.showModal(); requestAnimationFrame(function () { requestAnimationFrame(function () { d.classList.add('is-open'); }); }); }
+      function closeD() { d.classList.remove('is-open'); setTimeout(function () { if (d.open) d.close(); }, 460); }
+      if (o) o.addEventListener('click', openD);
+      if (c) c.addEventListener('click', closeD);
+      if (d) { d.addEventListener('cancel', function (e) { e.preventDefault(); closeD(); }); d.addEventListener('click', function (e) { if (e.target === d) closeD(); }); }
+
+      document.querySelectorAll('.bento-card').forEach(function (card) {
+        const delay = Number(card.getAttribute('data-delay') || 2400);
+        const interval = Number(card.getAttribute('data-interval') || 7500);
+        const backDuration = Math.round(interval * 0.55);
+        const frontDuration = backDuration * 2;
+        let flipTimer = null;
+        function scheduleFlip(customWait) {
+          clearTimeout(flipTimer);
+          const isBack = card.classList.contains('is-flipped');
+          flipTimer = setTimeout(function () { card.classList.toggle('is-flipped'); scheduleFlip(); }, typeof customWait === 'number' ? customWait : (isBack ? backDuration : frontDuration));
+        }
+        card.addEventListener('click', function () { card.classList.toggle('is-flipped'); scheduleFlip(); });
+        scheduleFlip(delay);
+      });
+
+      const I18N = {
+        vi: { heroEyebrow: 'NAM LONG STEEL · 01 / 07', heroHeadline: 'Bản lĩnh thép Việt cho những công trình thế kỷ.', heroLead: 'Tổ hợp luyện phôi lò điện hồ quang, cán thép hình chính xác và cảng xuất khẩu nước sâu hàng đầu Việt Nam.', scrollCue: 'Khám phá hành trình thép', card1Label: 'NĂM THÀNH LẬP', card1Desc: 'Thép kết cấu chuẩn ASTM, JIS & EN', card2Label: 'TẤN / NĂM', card2Desc: 'Công suất luyện & cán', card3Label: 'DWT CẢNG BIỂN', card3Desc: 'Cầu cảng xuất khẩu', card4Label: 'CÔNG TRÌNH', card4Desc: 'Dự án trọng điểm', card5Label: 'QUỐC GIA', card5Desc: 'Thị trường xuất khẩu', nav01: 'Trang chủ', nav02: 'Giới thiệu', nav03: 'Sản phẩm', nav04: 'Năng lực sản xuất', nav05: 'Dự án', nav06: 'Tin tức & Tuyển dụng', nav07: 'Liên hệ', drawerQuote: 'Báo giá' },
+        en: { heroEyebrow: 'NAM LONG STEEL · 01 / 07', heroHeadline: 'Vietnamese steel resilience for landmark infrastructure.', heroLead: 'Integrated electric arc furnace steelmaking, precision structural rolling, and deep-sea export port.', scrollCue: 'Explore the steel journey', card1Label: 'ESTABLISHED', card1Desc: 'Structural steel to ASTM, JIS & EN', card2Label: 'TONS / YEAR', card2Desc: 'Smelting & rolling', card3Label: 'DEEP-SEA PORT', card3Desc: 'Direct export berth', card4Label: 'PROJECTS', card4Desc: 'Landmark infrastructure', card5Label: 'COUNTRIES', card5Desc: 'Export markets', nav01: 'Home', nav02: 'About Us', nav03: 'Products', nav04: 'Capabilities', nav05: 'Projects', nav06: 'News & Careers', nav07: 'Contact', drawerQuote: 'Quote' }
+      };
+      const btnVi = document.getElementById('lang-vi'), btnEn = document.getElementById('lang-en');
+      function setLang(lang) {
+        const g = I18N[lang];
+        document.documentElement.lang = lang;
+        document.querySelectorAll('[data-i18n]').forEach(function (el) { const k = el.getAttribute('data-i18n'); if (g[k]) el.textContent = g[k]; });
+        btnVi.className = lang === 'vi' ? 'px-3 h-full text-light-primary bg-light-surface-container transition-colors' : 'px-3 h-full text-light-on-surface-variant hover:text-light-primary transition-colors';
+        btnEn.className = lang === 'en' ? 'px-3 h-full text-light-primary bg-light-surface-container transition-colors' : 'px-3 h-full text-light-on-surface-variant hover:text-light-primary transition-colors';
+      }
+      btnVi.addEventListener('click', function () { setLang('vi'); });
+      btnEn.addEventListener('click', function () { setLang('en'); });
+    })();
+  </script>
+
+
+</body></html>
